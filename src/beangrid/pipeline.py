@@ -184,7 +184,8 @@ def write_flat_csv(path: Path, variants: list[Variant]) -> None:
 def write_offers_csv(path: Path, offers: list[Offer]) -> None:
     fields = [
         "roaster", "title", "size", "grams", "price", "ppk", "compare_at", "sale_pct", "drop_pct", "deal_score",
-        "available", "origins", "process", "roast", "decaf", "blend", "style", "suspect", "flags", "url",
+        "available", "origins", "process", "roast", "decaf", "blend", "style", "suspect", "wholesale",
+        "members_only", "green", "flags", "url",
     ]
     with path.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields)
