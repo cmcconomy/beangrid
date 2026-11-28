@@ -1338,6 +1338,11 @@
    "Whole Bean"
   ]
  },
+ "https://justuscoffee.com/products/founders-roast-display-shipper": {
+  "checked": "2026-11-28",
+  "members_only": true,
+  "visible_options": null
+ },
  "https://justuscoffee.com/products/french": {
   "checked": "2026-11-26",
   "members_only": false,
@@ -1357,6 +1362,11 @@
    "Ground",
    "Whole Bean"
   ]
+ },
+ "https://justuscoffee.com/products/french-italian-half-pallet": {
+  "checked": "2026-11-28",
+  "members_only": true,
+  "visible_options": null
  },
  "https://justuscoffee.com/products/gondwana": {
   "checked": "2026-11-19",
@@ -2767,52 +2777,52 @@
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/colombia-las-cascadas-regional-lot-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/colombia-montebonito-marulanda-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/colombia-pompeya-cabildo-inga-regional-lot-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/colombia-praderita-pink-bourbon-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/colombia-villa-pastora-pink-bourbon-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/copy-of-ethiopia-teshome-gemechu-lot-2-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/costa-rica-ivan-solis-copey-yellow-honey": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/costa-rica-ivan-solis-cuatro-vientos-black-honey": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/costa-rica-ivan-solis-cuatro-vientos-modulacion-aromatica-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/costa-rica-ivan-solis-vara-blanca-raisin-honey": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
@@ -2826,82 +2836,82 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/ecuador-azuay-loja-community-lot-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/el-salvador-el-carmen-elite-bourbon-anaerobic-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/el-salvador-el-carmen-elite-bourbon-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/el-salvador-la-esperanza-belismelis-alvarez-family-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/el-salvador-santa-matilde-bourbon-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-agaro-abdulrherman-ababulgu-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-banko-chelchele-anaerobic-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-bekele-yutute-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-bona-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-chelbesa-one-station-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-chelbesa-one-station-washed-1": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-chelbesa-one-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-def-feres-sidama-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-dinkalem-ademe-wush-wush-honey": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-dinkalem-ademe-zema-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-gutiti-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-11-28",
   "members_only": false,
   "visible_options": null
  },
@@ -3364,6 +3374,11 @@
    "100g"
   ]
  },
+ "https://www.trafficcoffee.com/products/bonbons-dhalloween-2k26-\ud83d\udc80\ud83c\udf83\ud83c\udf6c\u2728\ud83d\udc80\ud83c\udf83\ud83c\udf6c\u2728": {
+  "checked": "2026-11-28",
+  "members_only": false,
+  "visible_options": null
+ },
  "https://www.trafficcoffee.com/products/cafe-bravo": {
   "checked": "2026-11-19",
   "members_only": true,
@@ -3468,6 +3483,11 @@
  "https://www.trafficcoffee.com/products/forin-house-blend": {
   "checked": "2026-11-21",
   "members_only": true,
+  "visible_options": null
+ },
+ "https://www.trafficcoffee.com/products/ghostroast-2k26": {
+  "checked": "2026-11-28",
+  "members_only": false,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/good-vibes": {
