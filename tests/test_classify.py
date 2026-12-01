@@ -43,6 +43,8 @@ def test_coffee(title, ptype, opts, has_weight):
         ("Copan - Raw Green Coffee - Honduras", "Green Coffee", "green_coffee"),
         ("Mile Zero Capsules", "Coffee", "pods"),
         ("Rosso Instant! Coffee / Homebody", "Retail Web", "instant"),
+        ("CAFÉ INSTANTANÉ: THE HATHAWAY PAR BOWS", "", "instant"),  # Paquebot
+        ("Café instantané - Holm Coffee Co", "Café", "instant"),
         ("Indian Spiced Chai", "Tea", "tea"),
         ("Thé vert Sencha", "", "tea"),
         ("Fernwood Coffee Long Sleeve Shirt", "Merchandise", "merch"),

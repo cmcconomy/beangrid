@@ -28,7 +28,7 @@ EXCLUDE_RULES: list[tuple[str, re.Pattern[str]]] = [
     ("ready_to_drink", re.compile(r"(?<![a-z])cold brew(?![a-z])")),
     ("drip_bags", _rx("drip ?bags?", "steeped", "coffee bags", "sachets?", "pour[- ]over bags?", "single serve",
                       "drip coffee box(?:es)?")),
-    ("instant", _rx("instant", "soluble", "concentrates?", "cold brew (?:can|bottle|concentrate)s?",
+    ("instant", _rx("instant", "instantanee?s?", "soluble", "concentrates?", "cold brew (?:can|bottle|concentrate)s?",
                     "ready to drink", "rtd", "cans?", "bottles?", "canettes?")),
     ("tea", _rx("tea", "teas", "the (?:noir|vert|blanc|oolong|chai|earl grey)", "chai", "matcha", "tisanes?",
                 "rooibos", "earl grey", "oolong")),
