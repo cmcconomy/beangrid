@@ -1599,6 +1599,15 @@
    "Whole Bean"
   ]
  },
+ "https://kickinghorsecoffee.ca/products/cliff-hanger-espresso-coffee": {
+  "checked": "2026-12-01",
+  "members_only": false,
+  "visible_options": [
+   "454g",
+   "850g",
+   "Whole Bean"
+  ]
+ },
  "https://kickinghorsecoffee.ca/products/jolly-ass": {
   "checked": "2026-11-26",
   "members_only": false,
@@ -2060,6 +2069,15 @@
   "visible_options": [
    "2.27kg - 5lb",
    "300g"
+  ]
+ },
+ "https://structurecoffeeroasters.com/products/winter-pack": {
+  "checked": "2026-12-01",
+  "members_only": false,
+  "visible_options": [
+   "Espresso grind",
+   "Filter grind",
+   "Whole bean"
   ]
  },
  "https://virginhillcoffee.com/products/colombian-supremo-black": {
@@ -3091,7 +3109,7 @@
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/guatemala-la-hermosa-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-01",
   "members_only": false,
   "visible_options": null
  },
@@ -3434,7 +3452,7 @@
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/dante-street": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-01",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3753,7 +3771,7 @@
   "visible_options": null
  },
  "https://zabcafe.com/products/bon-matin": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-01",
   "members_only": false,
   "visible_options": [
    "100g",
