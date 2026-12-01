@@ -93,3 +93,4 @@ https://cafebarista.ca  # Café Barista, Montreal, Quebec, CA (canvass 2026-11-2
 https://www.gravitycoffeeroasters.com  # Gravity Coffee Roasters, Calgary, Alberta, CA (manual add 2026-11-23)
 https://shop.devillecoffee.ca  # Deville Coffee, Calgary: Squarespace site, Shopify shop on this subdomain (manual add 2026-11-24)
 https://nordik.ca  # Nordik Café, Blainville, Quebec, CA (manual add 2026-11-24; roasts its own, also sold via The Roasters Pack)
+https://paquebot.ca  # Paquebot Café, montreal, Quebec, CA (canvass 2026-11-30)
