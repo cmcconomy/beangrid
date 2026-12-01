@@ -802,7 +802,7 @@ key,site,product_id,title,variant_title,grams,category,url,first_seen
 94celcius.com:39682851864655,94celcius.com,6641888624719,Orbitales 2.0 - Mélange Espresso,300g,300,coffee,https://94celcius.com/products/melange-espresso-orbitales,2026-11-13
 94celcius.com:39682851897423,94celcius.com,6641888624719,Orbitales 2.0 - Mélange Espresso,907g,907,coffee,https://94celcius.com/products/melange-espresso-orbitales,2026-11-13
 94celcius.com:39682851930191,94celcius.com,6641888624719,Orbitales 2.0 - Mélange Espresso,2253g (5 Lbs),2253,coffee,https://94celcius.com/products/melange-espresso-orbitales,2026-11-13
-94celcius.com:39851123114063,94celcius.com,6691306537039,Les Freshs — Café instantané | 94 Celcius × Hasty Coffee,,75,coffee,https://94celcius.com/products/freshs-cafe-instantane,2026-11-13
+94celcius.com:39851123114063,94celcius.com,6691306537039,Les Freshs — Café instantané | 94 Celcius × Hasty Coffee,,75,instant,https://94celcius.com/products/freshs-cafe-instantane,2026-11-13
 94celcius.com:40646654459983,94celcius.com,7017077080143,Le Club Expé,,600,subscription,https://94celcius.com/products/le-club-expe,2026-11-13
 94celcius.com:40804003184719,94celcius.com,7114390896719,Bonbons Maudits - Édition limitée,300g,300,coffee,https://94celcius.com/products/peche-mortel,2026-11-13
 94celcius.com:40804003250255,94celcius.com,7114390896719,Bonbons Maudits - Édition limitée,907g,907,coffee,https://94celcius.com/products/peche-mortel,2026-11-13
@@ -52346,6 +52346,52 @@ originhillcoffee.com:43024378331214,originhillcoffee.com,7704880054350,Brazil - 
 originhillcoffee.com:43419971092558,originhillcoffee.com,7820531236942,Nicaragua - Ferrufino Family,300g,300,coffee,https://originhillcoffee.com/products/nicaragua-ferrufino-family,2026-11-13
 originhillcoffee.com:43485658873934,originhillcoffee.com,7840704626766,Colombia - Luis Fernando Benavides,300g,300,coffee,https://originhillcoffee.com/products/colombia-luis-fernando-benavides,2026-11-13
 originhillcoffee.com:43485658906702,originhillcoffee.com,7840704626766,Colombia - Luis Fernando Benavides,100g,100,coffee,https://originhillcoffee.com/products/colombia-luis-fernando-benavides,2026-11-13
+paquebot.ca:37030257033372,paquebot.ca,5962115711132,Carte Cadeau - Achat en ligne uniquement,$25.00,,gift_card,https://paquebot.ca/products/carte-cadeau-paquebot-en-ligne-seulement,2026-12-01
+paquebot.ca:37030257066140,paquebot.ca,5962115711132,Carte Cadeau - Achat en ligne uniquement,$50.00,,gift_card,https://paquebot.ca/products/carte-cadeau-paquebot-en-ligne-seulement,2026-12-01
+paquebot.ca:37030257098908,paquebot.ca,5962115711132,Carte Cadeau - Achat en ligne uniquement,$100.00,,gift_card,https://paquebot.ca/products/carte-cadeau-paquebot-en-ligne-seulement,2026-12-01
+paquebot.ca:37030257131676,paquebot.ca,5962115711132,Carte Cadeau - Achat en ligne uniquement,$200.00,,gift_card,https://paquebot.ca/products/carte-cadeau-paquebot-en-ligne-seulement,2026-12-01
+paquebot.ca:37030257164444,paquebot.ca,5962115711132,Carte Cadeau - Achat en ligne uniquement,$500.00,,gift_card,https://paquebot.ca/products/carte-cadeau-paquebot-en-ligne-seulement,2026-12-01
+paquebot.ca:43237228118247,paquebot.ca,7704116920551,Paquebot Classique,300 g,300,coffee,https://paquebot.ca/products/cafe-paquebot-classique,2026-12-01
+paquebot.ca:43240311750887,paquebot.ca,7708179759335,Paquebot Funky,300 g,300,coffee,https://paquebot.ca/products/paquebot-funky,2026-12-01
+paquebot.ca:43240325677287,paquebot.ca,7708180906215,Paquebot Réconfort,300 g,300,coffee,https://paquebot.ca/products/paquebot-fonce,2026-12-01
+paquebot.ca:46934719365351,paquebot.ca,8420040507623,DECAFÉINÉ - COLOMBIE,300g,300,coffee,https://paquebot.ca/products/colombie-huila-decafeine,2026-12-01
+paquebot.ca:46934719496423,paquebot.ca,8420040573159,BRÉSIL - JOYEUX ROGER,300g,300,coffee,https://paquebot.ca/products/bresil-joyeux-roger-naturel-340g,2026-12-01
+paquebot.ca:46934719529191,paquebot.ca,8420040573159,BRÉSIL - JOYEUX ROGER,808g,808,coffee,https://paquebot.ca/products/bresil-joyeux-roger-naturel-340g,2026-12-01
+paquebot.ca:46934719791335,paquebot.ca,8420040736999,BREWMANCE,300g,300,coffee,https://paquebot.ca/products/brewmance-1,2026-12-01
+paquebot.ca:46934720020711,paquebot.ca,8420040966375,BON MATIN,300g,300,coffee,https://paquebot.ca/products/bon-matin,2026-12-01
+paquebot.ca:48042912317671,paquebot.ca,8527835594983,ÉTHIOPIE - KOSSA GESHE,300g,300,coffee,https://paquebot.ca/products/ethiopie-kossa-geshe,2026-12-01
+paquebot.ca:50415038038247,paquebot.ca,9016859918567,Bandana Paquebot - YEE-HAW,Rouge/ red,78,merch,https://paquebot.ca/products/bandana-yee-haw,2026-12-01
+paquebot.ca:50415038071015,paquebot.ca,9016859918567,Bandana Paquebot - YEE-HAW,Vert foncé / dark green,78,merch,https://paquebot.ca/products/bandana-yee-haw,2026-12-01
+paquebot.ca:50415038103783,paquebot.ca,9016859918567,Bandana Paquebot - YEE-HAW,Bleu marine / marine blue,78,merch,https://paquebot.ca/products/bandana-yee-haw,2026-12-01
+paquebot.ca:50425371132135,paquebot.ca,9042387632359,Trio Bandana Paquebot - YEE-HAW,,225,bundle,https://paquebot.ca/products/trio-bandana-paquebot-yee-haw,2026-12-01
+paquebot.ca:51596231672039,paquebot.ca,9409613234407,FROSTÉ - MÉLANGE DES FÊTES,300,300,coffee,https://paquebot.ca/products/froste-melange-des-fetes,2026-12-01
+paquebot.ca:51632354296039,paquebot.ca,9419468996839,GUATEMALA - FAMILLE PEREZ,300,300,coffee,https://paquebot.ca/products/guatemala-famille-perez-2026,2026-12-01
+paquebot.ca:51921379164391,paquebot.ca,9495739695335,Carte Cadeau - Échangeable aux cafés uniquement!,,,gift_card,https://paquebot.ca/products/carte-cadeau-echangeable-aux-cafes,2026-12-01
+paquebot.ca:52063533334759,paquebot.ca,9537354662119,Filtres V60,,113,equipment,https://paquebot.ca/products/filtre-a-cafe-v60,2026-12-01
+paquebot.ca:52063612371175,paquebot.ca,9537369866471,Filtres CHEMEX,,608,equipment,https://paquebot.ca/products/filtres-chemex,2026-12-01
+paquebot.ca:52063638716647,paquebot.ca,9537375338727,Filtres AeroPress,,68,equipment,https://paquebot.ca/products/filtres-aeropress,2026-12-01
+paquebot.ca:52120791285991,paquebot.ca,9554550227175,T-shirt Paquebot - Litchi,S,600,equipment,https://paquebot.ca/products/t-shirt-paquebot-litchi,2026-12-01
+paquebot.ca:52120791318759,paquebot.ca,9554550227175,T-shirt Paquebot - Litchi,M,600,equipment,https://paquebot.ca/products/t-shirt-paquebot-litchi,2026-12-01
+paquebot.ca:52120791351527,paquebot.ca,9554550227175,T-shirt Paquebot - Litchi,L,600,equipment,https://paquebot.ca/products/t-shirt-paquebot-litchi,2026-12-01
+paquebot.ca:52120791384295,paquebot.ca,9554550227175,T-shirt Paquebot - Litchi,XL,600,equipment,https://paquebot.ca/products/t-shirt-paquebot-litchi,2026-12-01
+paquebot.ca:52464590127335,paquebot.ca,9664546210023,CAFÉ INSTANTANÉ: JOYEUX ROGER,4,300,instant,https://paquebot.ca/products/cafe-instantane-joyeux-roger,2026-12-01
+paquebot.ca:52464969973991,paquebot.ca,9664638943463,CAFÉ INSTANTANÉ: GESHA BUESACO PAR ANGRY ROASTER,4,300,instant,https://paquebot.ca/products/cafe-instantane-gesha-buesaco-angryroster,2026-12-01
+paquebot.ca:52464987144423,paquebot.ca,9664643989735,CAFÉ INSTANTANÉ: THE HATHAWAY PAR BOWS,6,300,instant,https://paquebot.ca/products/cafe-instantane-bows,2026-12-01
+paquebot.ca:52470535094503,paquebot.ca,9666471493863,Filtres Osmo coniques,,140,equipment,https://paquebot.ca/products/filtres-osmo,2026-12-01
+paquebot.ca:52470579953895,paquebot.ca,9666490695911,Filtres Osmo ronds,,,equipment,https://paquebot.ca/products/filtres-osmo-ronds,2026-12-01
+paquebot.ca:52473940967655,paquebot.ca,9667078914279,THE MAD HOUSE,300,300,coffee,https://paquebot.ca/products/the-mad-house,2026-12-01
+paquebot.ca:52474176241895,paquebot.ca,9667098640615,PAPUA NEW GUINEA,250,250,coffee,https://paquebot.ca/products/papua-new-guinea,2026-12-01
+paquebot.ca:52942969012455,paquebot.ca,10377713844455,CATURRA BUBBLE GUM,250,250,coffee,https://paquebot.ca/products/caturra-bubble-gum,2026-12-01
+paquebot.ca:52970133160167,paquebot.ca,10387349569767,"Casquette Bon café, Bonne journée!",,84,equipment,https://paquebot.ca/products/casquette-paq,2026-12-01
+paquebot.ca:52970570580199,paquebot.ca,10387486245095,Bas vraiment confortables,M,600,equipment,https://paquebot.ca/products/bas-vraiment-confortables,2026-12-01
+paquebot.ca:52970570612967,paquebot.ca,10387486245095,Bas vraiment confortables,L,600,equipment,https://paquebot.ca/products/bas-vraiment-confortables,2026-12-01
+paquebot.ca:52970592370919,paquebot.ca,10387493290215,Tote bag Paquebot - Table tournante 2026,,225,equipment,https://paquebot.ca/products/tote-bag-paquebot-vinyle-2026,2026-12-01
+paquebot.ca:52998096781543,paquebot.ca,10392784503015,CAFÉ INSTANTANÉ: HOLM COFFEE CO,6,,instant,https://paquebot.ca/products/cafe-instantane-holm-coffee-co-jammin,2026-12-01
+paquebot.ca:52998245384423,paquebot.ca,10392824643815,CAFÉ INSTANTANÉ: HAVE FUN COFFEE,4,,instant,https://paquebot.ca/products/cafe-instantane-holm-coffee-co-copy,2026-12-01
+paquebot.ca:53002394173671,paquebot.ca,10394184876263,«DRIP BAG»: ÉTHIOPIEN NATUREL,6,113,drip_bags,https://paquebot.ca/products/drip-bag-ethiopien-naturel,2026-12-01
+paquebot.ca:53003032592615,paquebot.ca,10394465829095,«DRIP BAG»: COLOMBIEN NATUREL,6,113,drip_bags,https://paquebot.ca/products/drip-bag-colombien-naturel,2026-12-01
+paquebot.ca:53003601838311,paquebot.ca,10394717290727,«DRIP BAG»: HONDURAS NATUREL,6,113,drip_bags,https://paquebot.ca/products/drip-bag-honduras-naturel-1,2026-12-01
+paquebot.ca:53079798710503,paquebot.ca,8420040573159,BRÉSIL - JOYEUX ROGER,2268g (5 livres),2268,coffee,https://paquebot.ca/products/bresil-joyeux-roger-naturel-340g,2026-12-01
 paradigmspark.com:45027328589978,paradigmspark.com,8280630722714,Medium Roast Blend - Melody,300g,300,coffee,https://paradigmspark.com/products/medium-roast-blend,2026-11-13
 paradigmspark.com:45027328622746,paradigmspark.com,8280630722714,Medium Roast Blend - Melody,1kg,1000,coffee,https://paradigmspark.com/products/medium-roast-blend,2026-11-13
 paradigmspark.com:45027328655514,paradigmspark.com,8280630722714,Medium Roast Blend - Melody,5lb,2268,coffee,https://paradigmspark.com/products/medium-roast-blend,2026-11-13
@@ -74562,7 +74608,7 @@ zabcafe.com:53033857024309,zabcafe.com,10182371836213,KINTO - Pichet à COLD BRE
 zabcafe.com:53057012367669,zabcafe.com,10185416900917,SUBMINIMAL - Nanofoamer,Noir,113,equipment,https://zabcafe.com/products/subminimal-nanofoamer,2026-07-25
 zabcafe.com:53057012400437,zabcafe.com,10185416900917,SUBMINIMAL - Nanofoamer,Blanc,113,equipment,https://zabcafe.com/products/subminimal-nanofoamer,2026-07-25
 zabcafe.com:53100163531061,zabcafe.com,10586436403509,COLOMBIE - FRANK TORRES,200g,200,coffee,https://zabcafe.com/products/colombie-frank-torres-1,2026-07-16
-zabcafe.com:53106867503413,zabcafe.com,10588755231029,JOYEUX ROGER - CAFÉ INSTANTANÉ,,200,coffee,https://zabcafe.com/products/joyeux-roger-cafe-instantane,2026-07-16
+zabcafe.com:53106867503413,zabcafe.com,10588755231029,JOYEUX ROGER - CAFÉ INSTANTANÉ,,200,instant,https://zabcafe.com/products/joyeux-roger-cafe-instantane,2026-07-16
 zabcafe.com:53138133811509,zabcafe.com,10036875919669,HONDURAS - JESUS GALEAS,100g,100,coffee,https://zabcafe.com/products/honduras-jesus-galeas,2026-08-06
 zabcafe.com:53138133844277,zabcafe.com,10036875919669,HONDURAS - JESUS GALEAS,Bucket - 5lbs (Livraison locale seulement),2268,coffee,https://zabcafe.com/products/honduras-jesus-galeas,2026-08-06
 zabcafe.com:53138133877045,zabcafe.com,10036875919669,HONDURAS - JESUS GALEAS,Bucket - 15lbs (Livraison locale seulement),6803.9,coffee,https://zabcafe.com/products/honduras-jesus-galeas,2026-08-06

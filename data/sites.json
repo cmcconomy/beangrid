@@ -16,7 +16,7 @@
   "status": "ok",
   "error": null,
   "last_ok": "2026-12-01",
-  "coffee_variants": 75,
+  "coffee_variants": 74,
   "last_count": 76,
   "pending_count": null,
   "pending_runs": 0
@@ -615,6 +615,17 @@
   "pending_count": null,
   "pending_runs": 0
  },
+ "paquebot.ca": {
+  "url": "https://paquebot.ca",
+  "roaster": "ZAB",
+  "status": "ok",
+  "error": null,
+  "last_ok": "2026-12-01",
+  "coffee_variants": 15,
+  "last_count": 34,
+  "pending_count": null,
+  "pending_runs": 0
+ },
  "paradigmspark.com": {
   "url": "https://paradigmspark.com",
   "roaster": "David Kim Coffee",
@@ -1017,7 +1028,7 @@
   "status": "ok",
   "error": null,
   "last_ok": "2026-12-01",
-  "coffee_variants": 111,
+  "coffee_variants": 110,
   "last_count": 179,
   "pending_count": null,
   "pending_runs": 0
