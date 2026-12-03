@@ -1,6 +1,6 @@
 {
  "49thcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://49thcoffee.com",
   "banners": [
    "FREE SHIPPING ON ORDERS $60+"
@@ -17,7 +17,7 @@
   "private_collections": []
  },
  "94celcius.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://94celcius.com",
   "banners": [],
   "codes": [],
@@ -28,7 +28,7 @@
   "private_collections": []
  },
  "acecoffeeroasters.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://acecoffeeroasters.com",
   "banners": [],
   "codes": [],
@@ -39,7 +39,7 @@
   "private_collections": []
  },
  "agroroasters.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://agroroasters.com",
   "banners": [],
   "codes": [],
@@ -54,7 +54,7 @@
   "private_collections": []
  },
  "anchoredcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://anchoredcoffee.com",
   "banners": [
    "Free shipping over $75 CAD Left Right Currency CAD $ Down Canada (CAD $) United States (USD $)"
@@ -71,7 +71,7 @@
   "private_collections": []
  },
  "balzacs.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://balzacs.com",
   "banners": [],
   "codes": [],
@@ -86,7 +86,7 @@
   "private_collections": []
  },
  "beannorth.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://beannorth.com",
   "banners": [
    "Pause slideshow Play slideshow Monthly Subscriptions Save 5% 10% or 20% when you select subscribe! Cafe is OPEN 9am - 5pm Everyday! Now Open!!! November 16** POP up cafe downtown! 205 Main Street North Of Ordinary"
@@ -99,7 +99,7 @@
   "private_collections": []
  },
  "birdycoffeeco.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://birdycoffeeco.ca",
   "banners": [],
   "codes": [],
@@ -110,7 +110,7 @@
   "private_collections": []
  },
  "botany-rd.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://botany-rd.com",
   "banners": [
    "10% OFF FIRST ORDER USING CODE 'COFFEE10' FREE SHIPPING ON ORDERS OVER $70"
@@ -138,7 +138,7 @@
   "private_collections": []
  },
  "bowscoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://bowscoffee.com",
   "banners": [],
   "codes": [],
@@ -158,7 +158,7 @@
   "private_collections": []
  },
  "brulerieduquai.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.brulerieduquai.com",
   "banners": [
    "Email Facebook Instagram la réserve privée est ouverte · demandez votre accès livraison gratuite dès 65$ (100$ zone Atlantique) économisez 20% en vous abonnant à votre café préféré Langue français français english Pays/région Canada (CAD $)"
@@ -171,11 +171,37 @@
   },
   "subscription_pct": 20,
   "locksmith": true,
-  "hidden_products": [],
-  "private_collections": []
+  "hidden_products": [
+   "barbosa-reserve-privee",
+   "bresil-bioma-reserve-privee",
+   "bresil-naimeg-reserve-privee",
+   "bresil-olhos-dagua-reserve-privee",
+   "burundi-heza-honey-caracoli-reserve-privee",
+   "coffret-decouverte-reserve-privee",
+   "coffret-grands-crus-reserve-privee",
+   "coffret-origines-reserve-privee",
+   "costa-rica-don-joel-reserve-privee",
+   "ethiopie-banko-chelchele-anaerobie-naturel-reserve-privee",
+   "ethiopie-banko-chelchele-co-fermentation-citronnelle-reserve-privee",
+   "ethiopie-banko-chelchele-co-fermentation-rue-reserve-privee",
+   "ethiopie-desalegn-reserve-privee",
+   "guatemala-legendary-geisha-reserve-privee",
+   "honduras-pino-de-oro-reserve-privee",
+   "jamaique-blue-mountain-reserve-privee",
+   "kenya-ndiaini-nyeri-naturel-reserve-privee",
+   "ouganda-kigezi-valley-anaerobie-naturel-reserve-privee",
+   "ouganda-kigezi-valley-naturel-reserve-privee",
+   "tanzanie-gesha-neel-kavita-vohora-reserve-privee",
+   "yemen-nasir-allahaba-reserve-privee",
+   "yemen-sharqi-haraz-anaerobie-naturel-reserve-privee",
+   "yemen-sharqi-haraz-lave-reserve-privee"
+  ],
+  "private_collections": [
+   "reserve-privee"
+  ]
  },
  "cafebarista.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://cafebarista.ca",
   "banners": [],
   "codes": [],
@@ -186,7 +212,7 @@
   "private_collections": []
  },
  "cafepista.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://cafepista.com",
   "banners": [
    "Commande avant le 16 décembre pour recevoir avant Noël au Québec (10 déc. ailleurs au Canada) Commande avant le 16 décembre pour recevoir avant Noël au Québec (10 déc. ailleurs au Canada) Livraison gratuite dès 49$ au Québec (60$ ailleurs au Canada) Livraison gratuite dès 49$ au Québec (60$ ailleurs au Canada)"
@@ -203,7 +229,7 @@
   "private_collections": []
  },
  "cafetouche.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://cafetouche.ca",
   "banners": [],
   "codes": [],
@@ -218,7 +244,7 @@
   "private_collections": []
  },
  "candidcoffeeroasters.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://candidcoffeeroasters.ca",
   "banners": [],
   "codes": [],
@@ -229,7 +255,7 @@
   "private_collections": []
  },
  "cantookcafe.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://cantookcafe.com",
   "banners": [
    "LIVRAISON GRATUITE AVEC TOUT ACHAT DE 49$ ET PLUS."
@@ -246,7 +272,7 @@
   "private_collections": []
  },
  "coffeewallas.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://coffeewallas.com",
   "banners": [
    "FREE SHIPPING on all orders over $45 CAD in Canada & $85 USD in the USA ✈️",
@@ -264,7 +290,7 @@
   "private_collections": []
  },
  "continuumcoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://continuumcoffee.ca",
   "banners": [
    "Enjoy Free Shipping on Coffee Orders Over $50 (Canada Only)"
@@ -281,7 +307,7 @@
   "private_collections": []
  },
  "darkcitycoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://darkcitycoffee.com",
   "banners": [],
   "codes": [],
@@ -292,7 +318,7 @@
   "private_collections": []
  },
  "detourcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://detourcoffee.com",
   "banners": [
    "Limited Holiday Coffees Available NOW! 📦 FREE SHIPPING on ALL orders $ 60+ nationwide! 🚚 🇨🇦 SUBSCRIBE & SAVE 📥"
@@ -309,7 +335,7 @@
   "private_collections": []
  },
  "discoverycoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://discoverycoffee.com",
   "banners": [],
   "codes": [],
@@ -324,7 +350,7 @@
   "private_collections": []
  },
  "downeastcoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.downeastcoffee.ca",
   "banners": [
    "FREE SHIPPING on all orders over $90 FREE SHIPPING - orders $90+"
@@ -341,7 +367,7 @@
   "private_collections": []
  },
  "drumroaster.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.drumroaster.com",
   "banners": [
    "Free Shipping on coffee orders over $60!"
@@ -358,7 +384,7 @@
   "private_collections": []
  },
  "elevenspeedcoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.elevenspeedcoffee.ca",
   "banners": [],
   "codes": [],
@@ -369,7 +395,7 @@
   "private_collections": []
  },
  "elysiancoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://elysiancoffee.com",
   "banners": [
    "Free shipping on orders of $60 or more in Canada, $50 for subscriptions Our Cafes About Wholesale Contact"
@@ -386,7 +412,7 @@
   "private_collections": []
  },
  "enjoylunacoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://enjoylunacoffee.com",
   "banners": [],
   "codes": [],
@@ -397,7 +423,7 @@
   "private_collections": []
  },
  "epochchemistry.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://epochchemistry.ca",
   "banners": [],
   "codes": [],
@@ -423,7 +449,7 @@
   "private_collections": []
  },
  "ethicalbean.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://ethicalbean.com",
   "banners": [
    "free shipping for all orders over $99 Contact ca ca us"
@@ -450,7 +476,7 @@
   "private_collections": []
  },
  "evencoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://evencoffee.ca",
   "banners": [
    "FREE SHIPPING ON ORDERS OVER $70 WITHIN CANADA"
@@ -467,7 +493,7 @@
   "private_collections": []
  },
  "farocoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://farocoffee.com",
   "banners": [],
   "codes": [],
@@ -478,7 +504,7 @@
   "private_collections": []
  },
  "fernwoodcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://fernwoodcoffee.com",
   "banners": [],
   "codes": [],
@@ -493,7 +519,7 @@
   "private_collections": []
  },
  "firebeancoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://firebeancoffee.ca",
   "banners": [
    "Free Shipping on orders over $80 CAD"
@@ -510,7 +536,7 @@
   "private_collections": []
  },
  "flatlandcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://flatlandcoffee.com",
   "banners": [
    "Black Friday: 15% off ALL coffee, Nov 23–30 Black Friday: 15% off ALL coffee, Nov 23–30 Free shipping on orders over $100"
@@ -527,7 +553,7 @@
   "private_collections": []
  },
  "fratellocoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.fratellocoffee.com",
   "banners": [
    "Subscribers save 20% on every order · Roasted in Calgary"
@@ -540,20 +566,24 @@
   "private_collections": []
  },
  "gravitycoffeeroasters.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.gravitycoffeeroasters.com",
   "banners": [
-   "CYBER MONDAY SALE: 25% OFF SITEWIDE · NO CODE NEEDED · EXCLUDES GIFT CARDS & BUNDLES"
+   "**FREE SHIPPING OVER $80**"
   ],
   "codes": [],
-  "free_shipping": null,
+  "free_shipping": {
+   "amount": 80,
+   "region": null,
+   "text": "…FREE SHIPPING OVER $80**"
+  },
   "subscription_pct": null,
   "locksmith": false,
   "hidden_products": [],
   "private_collections": []
  },
  "halecoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.halecoffee.com",
   "banners": [
    "Free shipping Canada wide for all orders over $75!"
@@ -570,7 +600,7 @@
   "private_collections": []
  },
  "hellodemello.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://hellodemello.com",
   "banners": [
    "FREE SHIPPING ON ORDERS OVER $45"
@@ -592,7 +622,7 @@
   ]
  },
  "javablendcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://javablendcoffee.com",
   "banners": [],
   "codes": [],
@@ -603,16 +633,16 @@
   "private_collections": []
  },
  "javaroasters.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://javaroasters.ca",
   "banners": [
-   "FREE SHIPPING ON $67+ ORDERS"
+   "FREE SHIPPING ON $67+"
   ],
   "codes": [],
   "free_shipping": {
    "amount": 67,
    "region": null,
-   "text": "FREE SHIPPING ON $67+ ORDERS"
+   "text": "FREE SHIPPING ON $67+"
   },
   "subscription_pct": null,
   "locksmith": false,
@@ -620,7 +650,7 @@
   "private_collections": []
  },
  "jjbeancoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://jjbeancoffee.com",
   "banners": [
    "Christmas Delivery In Canada: Order By Dec 18 (BC: Dec 22, Alberta: Dec 21) Save 10% With Coffee Subscriptions Free Shipping On Orders Over $55 Within Canada"
@@ -637,7 +667,7 @@
   "private_collections": []
  },
  "justuscoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://justuscoffee.com",
   "banners": [
    "Facebook Instagram YouTube Free Shipping on orders over $59"
@@ -679,7 +709,7 @@
   ]
  },
  "kickinghorsecoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://kickinghorsecoffee.ca",
   "banners": [
    "WAKE UP. KICK ASS. FREE SHIPPING IN CANADA* ON ORDERS $75+ ROASTED IN CANADA"
@@ -696,7 +726,7 @@
   "private_collections": []
  },
  "lebruloir.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.lebruloir.com",
   "banners": [
    "LIVRAISON GRATUITE 35$ +"
@@ -713,7 +743,7 @@
   "private_collections": []
  },
  "lheureuxinc.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://lheureuxinc.com",
   "banners": [
    "Livraison gratuite partout au Canada à partir de 100$ Nous contacter B2B Langue Français Français English"
@@ -730,7 +760,7 @@
   "private_collections": []
  },
  "littlesistercoffeemaker.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.littlesistercoffeemaker.ca",
   "banners": [],
   "codes": [],
@@ -741,7 +771,7 @@
   "private_collections": []
  },
  "matchstickyvr.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://matchstickyvr.com",
   "banners": [],
   "codes": [],
@@ -752,7 +782,7 @@
   "private_collections": []
  },
  "melk.cafe": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://melk.cafe",
   "banners": [
    "Diaporama Pause Lire le diaporama Livraison gratuite à l’achat de 35 $ au QC / 45 $ au Canada et aux É.-U. Nous torréfions tous les mardis et mercredis!"
@@ -769,7 +799,7 @@
   "private_collections": []
  },
  "mikkocoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://mikkocoffee.com",
   "banners": [
    "Free Shipping on Orders Over $65 in Canada"
@@ -796,7 +826,7 @@
   "private_collections": []
  },
  "monogramcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://monogramcoffee.com",
   "banners": [],
   "codes": [],
@@ -811,7 +841,7 @@
   "private_collections": []
  },
  "movingcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.movingcoffee.com",
   "banners": [
    "BLACK FRIDAY STARTS at 9AM Pacific until Cyber Monday"
@@ -828,7 +858,7 @@
   ]
  },
  "nektar.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://nektar.ca",
   "banners": [
    "LIVRAISON GRATUITE au Canada sur les achats de 45$ et +"
@@ -845,7 +875,7 @@
   "private_collections": []
  },
  "nemesis.coffee": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.nemesis.coffee",
   "banners": [],
   "codes": [],
@@ -856,7 +886,7 @@
   "private_collections": []
  },
  "noctcoffee.myshopify.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://noctcoffee.myshopify.com",
   "banners": [
    "Free shipping in Canada on orders over $80",
@@ -874,7 +904,7 @@
   "private_collections": []
  },
  "nordik.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://nordik.ca",
   "banners": [
    "Envie d'économiser 10% sur votre première commande?"
@@ -887,7 +917,7 @@
   "private_collections": []
  },
  "originhillcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://originhillcoffee.com",
   "banners": [],
   "codes": [],
@@ -898,7 +928,7 @@
   "private_collections": []
  },
  "paquebot.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://paquebot.ca",
   "banners": [
    "Livraison gratuite ( 75$+) Langue Fr Français English"
@@ -915,7 +945,7 @@
   "private_collections": []
  },
  "paradigmspark.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://paradigmspark.com",
   "banners": [
    "Instagram Email Free shipping on orders over $50 in Canada Country/region Canada (CAD $)"
@@ -932,7 +962,7 @@
   "private_collections": []
  },
  "philsebastian.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://philsebastian.com",
   "banners": [],
   "codes": [],
@@ -943,7 +973,7 @@
   "private_collections": []
  },
  "pilotcoffeeroasters.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.pilotcoffeeroasters.com",
   "banners": [],
   "codes": [],
@@ -954,7 +984,7 @@
   "private_collections": []
  },
  "pivot-coffee-roastery.myshopify.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://pivot-coffee-roastery.myshopify.com",
   "banners": [
    "FREE SHIPPING! ANYWHERE IN ONTARIO WITH A MINIMUM PURCHASE OF $125 OR MORE, USE PROMO CODE PCR125. (SUBSCRIPTIONS EXCLUDED)"
@@ -982,7 +1012,7 @@
   "private_collections": []
  },
  "prairielilycoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://prairielilycoffee.com",
   "banners": [],
   "codes": [],
@@ -993,7 +1023,7 @@
   "private_collections": []
  },
  "propellercoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.propellercoffee.com",
   "banners": [
    "🎉 Free Shipping on Coffee Bean Orders Over $50 🎉"
@@ -1010,7 +1040,7 @@
   "private_collections": []
  },
  "quietlycoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.quietlycoffee.com",
   "banners": [
    "QUIETLY MERCH ON SALE! ○ FREE SHIPPING OVER $75"
@@ -1027,7 +1057,7 @@
   "private_collections": []
  },
  "rampagecoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://rampagecoffee.com",
   "banners": [],
   "codes": [],
@@ -1042,7 +1072,7 @@
   "private_collections": []
  },
  "receivercoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://receivercoffee.com",
   "banners": [
    "FREE SHIPPING ON ORDERS OVER $95"
@@ -1059,7 +1089,7 @@
   "private_collections": []
  },
  "regardcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.regardcoffee.com",
   "banners": [
    "Free shipping over $100. Orders will be shipped on Thursdays. No shipping will happen for the week of Nov 23 - Dec 2. Shipping will resume Dec 3."
@@ -1076,7 +1106,7 @@
   "private_collections": []
  },
  "reunioncoffeeroasters.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://reunioncoffeeroasters.com",
   "banners": [],
   "codes": [],
@@ -1087,7 +1117,7 @@
   "private_collections": []
  },
  "revolvercoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://revolvercoffee.ca",
   "banners": [],
   "codes": [],
@@ -1098,7 +1128,7 @@
   "private_collections": []
  },
  "rocanini.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.rocanini.com",
   "banners": [],
   "codes": [],
@@ -1109,7 +1139,7 @@
   "private_collections": []
  },
  "roguewavecoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.roguewavecoffee.ca",
   "banners": [
    "Pre-order your Coffee Gift Box here! Starts shipping Dec 4. View our Holiday Shipping Deadlines here! Free Shipping in Canada on Orders Over $45 We are currently accepting US orders with extra processing time. Click here to learn more."
@@ -1126,7 +1156,7 @@
   "private_collections": []
  },
  "rohicoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://rohicoffee.ca",
   "banners": [
    "Whatsapp 647-230-3300 Ships from Markham, ON Free shipping on most orders over $75"
@@ -1143,7 +1173,7 @@
   "private_collections": []
  },
  "rossocoffeeroasters.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.rossocoffeeroasters.com",
   "banners": [],
   "codes": [],
@@ -1158,7 +1188,7 @@
   "private_collections": []
  },
  "sainthenri.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://sainthenri.ca",
   "banners": [
    "Livraison gratuite au Québec pour les commandes de 65 $ et + (avant taxes et après rabais) hors produits Breville. États-Unis : livraisons suspendues jusqu'à nouvel ordre."
@@ -1175,7 +1205,7 @@
   "private_collections": []
  },
  "samjamescoffeebar.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://samjamescoffeebar.com",
   "banners": [
    "FREE SHIPPING CANADA WIDE WITH A $60 SUBSCRIPTION click here FREE SHIPPING ONTARIO OVER $75 learn more"
@@ -1192,7 +1222,7 @@
   "private_collections": []
  },
  "september.coffee": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://september.coffee",
   "banners": [
    "Previous Free Shipping on Orders Over $70 CAD & USA $80 USD USA - We are now shipping with UPS and FedEx - Please allow extra time for package processing, clearance and shipping (4-10 days) Subscribers gain access to free shipping without order minimums. Learn more... Next"
@@ -1220,7 +1250,7 @@
   "private_collections": []
  },
  "sethtaylor.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://sethtaylor.ca",
   "banners": [
    "SHIPPING VIA UPS, PUROLATOR & CANADA POST. FREE SHIPPING IN CANADA AT $65"
@@ -1237,7 +1267,7 @@
   "private_collections": []
  },
  "shop.devillecoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://shop.devillecoffee.ca",
   "banners": [
    "FREE SHIPPING ON ORDERS OVER $50"
@@ -1254,7 +1284,7 @@
   "private_collections": []
  },
  "shop.ethicaroasters.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://shop.ethicaroasters.com",
   "banners": [],
   "codes": [],
@@ -1265,7 +1295,7 @@
   "private_collections": []
  },
  "smiletigercoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://smiletigercoffee.com",
   "banners": [],
   "codes": [],
@@ -1276,7 +1306,7 @@
   "private_collections": []
  },
  "sorellina.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://sorellina.ca",
   "banners": [],
   "codes": [],
@@ -1287,7 +1317,7 @@
   "private_collections": []
  },
  "stereocoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://stereocoffee.com",
   "banners": [],
   "codes": [],
@@ -1298,7 +1328,7 @@
   "private_collections": []
  },
  "structurecoffeeroasters.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://structurecoffeeroasters.com",
   "banners": [],
   "codes": [],
@@ -1309,7 +1339,7 @@
   "private_collections": []
  },
  "subtext.coffee": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.subtext.coffee",
   "banners": [
    "Free shipping in Canada on coffee orders over $60 CAD. Free shipping to the continental US on coffee orders over $75 USD. New flat rate shipping : To the UK on orders over £60. To most of Europe on orders over €65."
@@ -1326,7 +1356,7 @@
   "private_collections": []
  },
  "theangryroaster.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://theangryroaster.com",
   "banners": [],
   "codes": [],
@@ -1341,7 +1371,7 @@
   "private_collections": []
  },
  "thelibraryspecialtycoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.thelibraryspecialtycoffee.com",
   "banners": [],
   "codes": [],
@@ -1352,7 +1382,7 @@
   "private_collections": []
  },
  "thombargen.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.thombargen.com",
   "banners": [],
   "codes": [],
@@ -1363,7 +1393,7 @@
   "private_collections": []
  },
  "trafficcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://www.trafficcoffee.com",
   "banners": [
    "On Sale"
@@ -1406,7 +1436,7 @@
   ]
  },
  "transcendcoffee.ca": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://transcendcoffee.ca",
   "banners": [],
   "codes": [],
@@ -1421,7 +1451,7 @@
   "private_collections": []
  },
  "ursaecafe.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://ursaecafe.com",
   "banners": [],
   "codes": [],
@@ -1432,7 +1462,7 @@
   "private_collections": []
  },
  "virginhillcoffee.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://virginhillcoffee.com",
   "banners": [
    "Canadian owned 🍁 Roasted in Québec ⚜️ FREE SHIPPING accross Canada on orders over $59! English English Français"
@@ -1449,7 +1479,7 @@
   "private_collections": []
  },
  "yourstrulycoffee.myshopify.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://yourstrulycoffee.myshopify.com",
   "banners": [],
   "codes": [],
@@ -1464,7 +1494,7 @@
   "private_collections": []
  },
  "za-klo-torrefactrices.myshopify.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://za-klo-torrefactrices.myshopify.com",
   "banners": [],
   "codes": [],
@@ -1475,7 +1505,7 @@
   "private_collections": []
  },
  "zabcafe.com": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "url": "https://zabcafe.com",
   "banners": [],
   "codes": [],

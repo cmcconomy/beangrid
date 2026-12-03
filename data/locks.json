@@ -1077,6 +1077,11 @@
    "whole bean bag (2lb)"
   ]
  },
+ "https://evencoffee.ca/products/custom-brazil-misc-1kg": {
+  "checked": "2026-12-03",
+  "members_only": true,
+  "visible_options": null
+ },
  "https://farocoffee.com/products/decafeine-de-cana-1lb": {
   "checked": "2026-11-19",
   "members_only": false,
@@ -2080,6 +2085,24 @@
    "Whole bean"
   ]
  },
+ "https://ursaecafe.com/products/7-cielo": {
+  "checked": "2026-12-03",
+  "members_only": false,
+  "visible_options": [
+   "2 lbs",
+   "340g",
+   "5 lbs"
+  ]
+ },
+ "https://ursaecafe.com/products/borealis": {
+  "checked": "2026-12-03",
+  "members_only": false,
+  "visible_options": [
+   "2 lbs",
+   "340g",
+   "5 lbs"
+  ]
+ },
  "https://virginhillcoffee.com/products/colombian-supremo-black": {
   "checked": "2026-11-26",
   "members_only": false,
@@ -2167,10 +2190,10 @@
   ]
  },
  "https://www.brulerieduquai.com/products/bad-girl-espresso": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -2181,10 +2204,10 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/bosco": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -2253,28 +2276,28 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/crema-special": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
  },
  "https://www.brulerieduquai.com/products/decaf-bio": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
  },
  "https://www.brulerieduquai.com/products/decaf-espresso": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -2287,28 +2310,28 @@
   ]
  },
  "https://www.brulerieduquai.com/products/edition-mousson": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
  },
  "https://www.brulerieduquai.com/products/espresso-italiano-bio": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
  },
  "https://www.brulerieduquai.com/products/espresso-milano": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg"
   ]
  },
@@ -2333,10 +2356,10 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/eveil-du-boulanger": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg"
   ]
  },
@@ -2346,10 +2369,10 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/harrar": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -2360,10 +2383,10 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/inspiri-bio": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -2407,26 +2430,26 @@
   ]
  },
  "https://www.brulerieduquai.com/products/melange-euro": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg"
   ]
  },
  "https://www.brulerieduquai.com/products/melange-maison": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg"
   ]
  },
  "https://www.brulerieduquai.com/products/moka-djimmah": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -2449,10 +2472,10 @@
   ]
  },
  "https://www.brulerieduquai.com/products/reveil-zombie": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -2463,10 +2486,10 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/viva": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -2494,10 +2517,10 @@
   ]
  },
  "https://www.brulerieduquai.com/products/yirgacheffe": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": [
-   "10kg",
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -3143,52 +3166,52 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/honduras-gerardo-moreno-parainema-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/honduras-moreno-family-el-filo-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/honduras-moreno-family-piedras-amarillas-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/kenya-gichuka-factory-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/kenya-maganjo-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/kenya-mukunga-kiambu-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/myanmar-a-lel-chaung-village-natural-2026": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/myanmar-mya-paw-saw-pao-village-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/myanmar-myay-ni-kone-natural-2026": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/myanmar-ta-ngo-village-lot-84-catuai-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
@@ -3202,32 +3225,32 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/myanmay-a-lel-chaung-village-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/nicaragua-el-limoncillo-javanica-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/nicaragua-finca-un-regalo-de-dios-yellow-catuai-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/nicaragua-nueva-segovia-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/panama-boquete-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/panama-carmen-estate-caturra-lot-4-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
@@ -3242,22 +3265,22 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/panama-carmen-estate-caturra-lot-6-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/peru-estrellas-de-cajamarca-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/peru-maria-estela-la-perla-yellow-caturra-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/rwanda-dukorere-duterimbere-lot-33-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-03",
   "members_only": false,
   "visible_options": null
  },
