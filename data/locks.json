@@ -1199,12 +1199,15 @@
   ]
  },
  "https://justuscoffee.com/products/atlantic-blend": {
-  "checked": "2026-11-19",
-  "members_only": true,
-  "visible_options": null
+  "checked": "2026-12-04",
+  "members_only": false,
+  "visible_options": [
+   "12 oz",
+   "Ground"
+  ]
  },
  "https://justuscoffee.com/products/banko-in-bloom": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "members_only": false,
   "visible_options": [
    "Whole Bean"
@@ -1216,7 +1219,7 @@
   "visible_options": null
  },
  "https://justuscoffee.com/products/berwick-camp-grounds-blend": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "members_only": true,
   "visible_options": null
  },
@@ -2225,9 +2228,10 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/bresil-dourado": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "members_only": false,
   "visible_options": [
+   "10kg - en grains",
    "2kg",
    "340g"
   ]
@@ -3285,12 +3289,12 @@
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/rwanda-dukorere-kawa-bukure-lot-5-washed": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/rwanda-kanzu-lot-4-natural": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "members_only": false,
   "visible_options": null
  },
@@ -3648,7 +3652,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/minutepapillon": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3694,7 +3698,7 @@
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/olympus": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3854,7 +3858,7 @@
   ]
  },
  "https://zabcafe.com/products/colombie-huila-decafeine": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "members_only": false,
   "visible_options": [
    "100g",
@@ -3874,7 +3878,7 @@
   ]
  },
  "https://zabcafe.com/products/ethiopie-kossa-geshe": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "members_only": false,
   "visible_options": [
    "100g",
