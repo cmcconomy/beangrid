@@ -782,6 +782,7 @@ key,site,product_id,title,variant_title,grams,category,url,first_seen
 49thcoffee.com:44527738617919,49thcoffee.com,8543048433727,Breville the Smart Grinder™ Pro,Brushed Stainless Steel,12610,equipment,https://49thcoffee.com/products/breville-the-smart-grinder™-pro,2026-12-03
 49thcoffee.com:44527760179263,49thcoffee.com,8543057281087,Breville the Dose Control™ Pro,Brushed Stainless Steel,12610,equipment,https://49thcoffee.com/products/breville-the-dose-control™-pro,2026-12-03
 49thcoffee.com:44527782723647,49thcoffee.com,8543066751039,Breville the Temp Control™ Milk Jug,Brushed Stainless Steel,350,equipment,https://49thcoffee.com/products/breville-the-temp-control™-milk-jug,2026-12-03
+49thcoffee.com:44748431523903,49thcoffee.com,8584853094463,Timemore Chestnut S3 Grinder,,500,equipment,https://49thcoffee.com/products/timemore-chestnut-s3-grinder,2026-12-05
 94celcius.com:28745747005519,94celcius.com,3702554853455,Épcies à Barbecue et café avec La pincée,,400,syrup_food,https://94celcius.com/products/enrobage-chic-barbecue-94-celcius-ft-la-pincee,2026-11-13
 94celcius.com:31551120867407,94celcius.com,4421711790159,*DECAF* Pain aux Bananes (Elias et Shady Bayter) - Colombie,300g,300,coffee,https://94celcius.com/products/decaf-colombie,2026-11-13
 94celcius.com:31551120900175,94celcius.com,4421711790159,*DECAF* Pain aux Bananes (Elias et Shady Bayter) - Colombie,907g,907,coffee,https://94celcius.com/products/decaf-colombie,2026-11-13
@@ -19747,7 +19748,7 @@ birdycoffeeco.ca:44069849104441,birdycoffeeco.ca,7775912624185,PARTRIDGE IN A PE
 birdycoffeeco.ca:44069849137209,birdycoffeeco.ca,7775912624185,PARTRIDGE IN A PEAR TREE | Christmas Blend (WS),5Ibs / Filter Ground,2268,coffee,https://birdycoffeeco.ca/products/partridge-in-a-pear-tree-christmas-blend-ws,2026-12-01
 birdycoffeeco.ca:44204899565625,birdycoffeeco.ca,7815615840313,NICARAGUA | El Arbol Maracaturra,200g / Whole Bean,200,coffee,https://birdycoffeeco.ca/products/nicaragua-el-arbol-maracaturra,2026-11-13
 birdycoffeeco.ca:44204899598393,birdycoffeeco.ca,7815615840313,NICARAGUA | El Arbol Maracaturra,200g / Filter Ground,200,coffee,https://birdycoffeeco.ca/products/nicaragua-el-arbol-maracaturra,2026-11-13
-birdycoffeeco.ca:44207674261561,birdycoffeeco.ca,7816737521721,TWELVE BIRDS OF CHRISTMAS | Coffee Advent Calendar  **AVAILABLE NOW**,,1000,bundle,https://birdycoffeeco.ca/products/12-birds-of-christmas-coffee-advent-calendar,2026-11-18
+birdycoffeeco.ca:44207674261561,birdycoffeeco.ca,7816737521721,TWELVE BIRDS OF CHRISTMAS | Coffee Advent Calendar,,1000,bundle,https://birdycoffeeco.ca/products/12-birds-of-christmas-coffee-advent-calendar,2026-11-18
 birdycoffeeco.ca:44213843296313,birdycoffeeco.ca,7815615840313,NICARAGUA | El Arbol Maracaturra,200g / French Press,200,coffee,https://birdycoffeeco.ca/products/nicaragua-el-arbol-maracaturra,2026-11-13
 birdycoffeeco.ca:44336865476665,birdycoffeeco.ca,7580534341689,EARLY BIRD | Medium Roast Blend,300g / Whole Bean,300,coffee,https://birdycoffeeco.ca/products/early-bird-medium-roast-blends,2026-11-13
 birdycoffeeco.ca:44336865509433,birdycoffeeco.ca,7580534341689,EARLY BIRD | Medium Roast Blend,300g / Filter Ground,300,coffee,https://birdycoffeeco.ca/products/early-bird-medium-roast-blends,2026-11-13
@@ -23023,7 +23024,7 @@ cafebarista.ca:67642214777014,cafebarista.ca,8545831125174,Boîte Ouverte - RE D
 cafebarista.ca:67996748185782,cafebarista.ca,15453299146934,Rocket R58 Tune,Noir,,equipment,https://cafebarista.ca/products/rocket-r58-tune,2026-11-20
 cafebarista.ca:67996753363126,cafebarista.ca,15453299146934,Rocket R58 Tune,Chrome,,equipment,https://cafebarista.ca/products/rocket-r58-tune,2026-11-20
 cafebarista.ca:68008949350582,cafebarista.ca,15457694580918,Tasse Club Café,,300,subscription,https://cafebarista.ca/products/tasse-club-cafe,2026-11-20
-cafebarista.ca:68008964718774,cafebarista.ca,15457699463350,Mélange à Brownies Moka -  Barista x Withenshaw,,650,equipment,https://cafebarista.ca/products/melange-a-brownies-saveur-moka,2026-11-20
+cafebarista.ca:68008964718774,cafebarista.ca,15457699463350,Mélange à Brownies Moka - Barista x Withenshaw,,650,equipment,https://cafebarista.ca/products/melange-a-brownies-saveur-moka,2026-11-20
 cafebarista.ca:68009006039222,cafebarista.ca,15457720500406,Tapis de pressage en coin logo Barista 58 mm,,200,equipment,https://cafebarista.ca/products/tapis-de-pressage-en-coin-logo-barista-58-mm,2026-11-25
 cafebarista.ca:68009017049270,cafebarista.ca,15457723383990,Presse-café Barista 58mm,,300,equipment,https://cafebarista.ca/products/presse-cafe-barista,2026-11-25
 cafebarista.ca:68009022390454,cafebarista.ca,15457725841590,Pichet à lait Barista,,200,syrup_food,https://cafebarista.ca/products/pichet-a-lait-barista,2026-11-25
@@ -27543,6 +27544,8 @@ continuumcoffee.ca:47281675567300,continuumcoffee.ca,8902656721092,Sugar & Spice
 continuumcoffee.ca:47281675600068,continuumcoffee.ca,8902656721092,Sugar & Spice - Holiday Blend,5 lb,2268,coffee,https://continuumcoffee.ca/products/sugar-spice-seasonal-blend,2026-11-15
 continuumcoffee.ca:47334369951940,continuumcoffee.ca,8913876680900,Hacienda La Papaya Geisha - Ecuador *Special Release*,100 g,100,coffee,https://continuumcoffee.ca/products/hacienda-la-papaya-ecuador,2026-11-22
 continuumcoffee.ca:47334369984708,continuumcoffee.ca,8913876680900,Hacienda La Papaya Geisha - Ecuador *Special Release*,2 lb,907.2,coffee,https://continuumcoffee.ca/products/hacienda-la-papaya-ecuador,2026-11-22
+continuumcoffee.ca:47520310984900,continuumcoffee.ca,8936756052164,Colombia El Obraje - 75% Coffee Bean-to-Bar,,50,coffee,https://continuumcoffee.ca/products/colombia-el-obraje-coffee-bean-to-bar,2026-12-05
+continuumcoffee.ca:47520391004356,continuumcoffee.ca,8936778629316,Colombia Wilton Benitez - 68% Milk Coffee Bean-to-Bar,,50,coffee,https://continuumcoffee.ca/products/colombia-wilton-benitez-milk-coffee-bean-to-bar,2026-12-05
 darkcitycoffee.com:46376405991651,darkcitycoffee.com,8853651488995,#2 Melitta Bamboo Cone Filter 80/pk,,,merch,https://darkcitycoffee.com/products/melitta_bamboo_cone_filter_80pk,2026-11-13
 darkcitycoffee.com:46376406417635,darkcitycoffee.com,8853651816675,Bodum 8 Cup Replacement Beaker - No Spout,,,equipment,https://darkcitycoffee.com/products/bodum_8_cup_replacement_beaker,2026-11-13
 darkcitycoffee.com:46376407335139,darkcitycoffee.com,8853651947747,Bodum CHAMBORD French Press,,,equipment,https://darkcitycoffee.com/products/bodum_chambord_french_press,2026-11-13
@@ -35863,8 +35866,8 @@ enjoylunacoffee.com:50932856750137,enjoylunacoffee.com,10395947434041,"Basha Bek
 enjoylunacoffee.com:50932856782905,enjoylunacoffee.com,10395947434041,"Basha Bekele Natural (minis) | Sidama, Ethiopia",1 kilogram / Nov 17th,1000,coffee,https://enjoylunacoffee.com/products/basha-bekele-natural-minis-sidama-ethiopia,2026-11-13
 enjoylunacoffee.com:50933903228985,enjoylunacoffee.com,10395983577145,"Hanan Million Natural | Guji, Ethiopia",250 grams / Nov 17th,250,coffee,https://enjoylunacoffee.com/products/basha-bekele-natural-minis-sidama-ethiopia-copy,2026-11-13
 enjoylunacoffee.com:50933903261753,enjoylunacoffee.com,10395983577145,"Hanan Million Natural | Guji, Ethiopia",1 kilogram / Nov 17th,1000,coffee,https://enjoylunacoffee.com/products/basha-bekele-natural-minis-sidama-ethiopia-copy,2026-11-13
-enjoylunacoffee.com:50934086402105,enjoylunacoffee.com,10395987345465,"Moata Raya Lunar Honey | Agaro, Ethiopia",250 grams,250,coffee,https://enjoylunacoffee.com/products/hanan-million-natural-guji-ethiopia-copy,2026-11-13
-enjoylunacoffee.com:50934086434873,enjoylunacoffee.com,10395987345465,"Moata Raya Lunar Honey | Agaro, Ethiopia",1 kilogram,1000,coffee,https://enjoylunacoffee.com/products/hanan-million-natural-guji-ethiopia-copy,2026-11-13
+enjoylunacoffee.com:50934086402105,enjoylunacoffee.com,10395987345465,"Moata Raya Lunar Honey | Agaro, Ethiopia",250 grams / Nov 24th,250,coffee,https://enjoylunacoffee.com/products/hanan-million-natural-guji-ethiopia-copy,2026-11-13
+enjoylunacoffee.com:50934086434873,enjoylunacoffee.com,10395987345465,"Moata Raya Lunar Honey | Agaro, Ethiopia",1 kilogram / Nov 24th,1000,coffee,https://enjoylunacoffee.com/products/hanan-million-natural-guji-ethiopia-copy,2026-11-13
 enjoylunacoffee.com:51088665509945,enjoylunacoffee.com,8442777174073,"Habtamu Fikadu - Chelbesa site (Kurume, Dega & Wolisho) | Gedeb, Ethiopia",250 grams / Oct 27th,250,coffee,https://enjoylunacoffee.com/products/habtamu-fikadu-danche-site-kurume-dega-gedeb-ethiopia-copy,2026-11-13
 enjoylunacoffee.com:51088665542713,enjoylunacoffee.com,8442777174073,"Habtamu Fikadu - Chelbesa site (Kurume, Dega & Wolisho) | Gedeb, Ethiopia",1 kilogram / Oct 27th,1000,coffee,https://enjoylunacoffee.com/products/habtamu-fikadu-danche-site-kurume-dega-gedeb-ethiopia-copy,2026-11-13
 enjoylunacoffee.com:51088695001145,enjoylunacoffee.com,8438275702841,"Habtamu Fikadu - Danche site (Kurume & Dega) | Gedeb, Ethiopia",250 grams / Oct 27th,250,coffee,https://enjoylunacoffee.com/products/habtamu-fikadu-danche-site-kurume-dega-gedeb-ethiopia,2026-11-13
@@ -36169,6 +36172,8 @@ epochchemistry.ca:68634044137695,epochchemistry.ca,15545270567135,Epoch 9: Estat
 epochchemistry.ca:68686397997279,epochchemistry.ca,8739357753567,HARIO V60-02 Ceramic,Matte Black,1000,equipment,https://epochchemistry.ca/products/hario-v60-02-ceramic-dripper-set,2026-12-04
 epochchemistry.ca:68686459142367,epochchemistry.ca,8739357753567,HARIO V60-02 Ceramic,Light blue,1000,equipment,https://epochchemistry.ca/products/hario-v60-02-ceramic-dripper-set,2026-12-04
 epochchemistry.ca:68686538277087,epochchemistry.ca,15555765764319,"Coffee Sock, CHEMEX reusable cotton filter",Cotton,100,equipment,https://epochchemistry.ca/products/coffee-sock-chemex-reusable-cotton-filter,2026-12-04
+epochchemistry.ca:68699433926879,epochchemistry.ca,15557679186143,KOGU ITTEKI Pour-Over Kettle,Matte Black,884,equipment,https://epochchemistry.ca/products/kogu-itteki-pour-over-kettle,2026-12-05
+epochchemistry.ca:68699433959647,epochchemistry.ca,15557679186143,KOGU ITTEKI Pour-Over Kettle,Polished Steel,884,equipment,https://epochchemistry.ca/products/kogu-itteki-pour-over-kettle,2026-12-05
 equatorcoffeeroasters.com:33306805895213,equatorcoffeeroasters.com,4789110341677,Freakin' Good Coffee,340g/12oz / Whole Bean,340,coffee,https://equatorcoffeeroasters.com/products/freakin-good-coffee-organic-fair-trade,2026-11-15
 equatorcoffeeroasters.com:33306805927981,equatorcoffeeroasters.com,4789110341677,Freakin' Good Coffee,340g/12oz / Ground - Medium,340,coffee,https://equatorcoffeeroasters.com/products/freakin-good-coffee-organic-fair-trade,2026-11-15
 equatorcoffeeroasters.com:33306805993517,equatorcoffeeroasters.com,4789110341677,Freakin' Good Coffee,2.27kg/5lb / Whole Bean,2270,coffee,https://equatorcoffeeroasters.com/products/freakin-good-coffee-organic-fair-trade,2026-11-15
@@ -39826,6 +39831,7 @@ flatlandcoffee.com:33221118066751,flatlandcoffee.com,4517018042431,Gift Cards (I
 flatlandcoffee.com:33221118099519,flatlandcoffee.com,4517018042431,Gift Cards (In-store),$75,,gift_card,https://flatlandcoffee.com/products/gift-card,2026-11-13
 flatlandcoffee.com:33221118132287,flatlandcoffee.com,4517018042431,Gift Cards (In-store),$100,,gift_card,https://flatlandcoffee.com/products/gift-card,2026-11-13
 flatlandcoffee.com:33221118165055,flatlandcoffee.com,4517018042431,Gift Cards (In-store),$150,,gift_card,https://flatlandcoffee.com/products/gift-card,2026-11-13
+flatlandcoffee.com:40242336497727,flatlandcoffee.com,7239054884927,Flatland Tote Bag,,227,merch,https://flatlandcoffee.com/products/flatland-tote-bag,2026-12-05
 flatlandcoffee.com:40286661312575,flatlandcoffee.com,700000075839,Peru Decaf,300g,300,coffee,https://flatlandcoffee.com/products/peru-decaf,2026-11-13
 flatlandcoffee.com:40286661345343,flatlandcoffee.com,700000075839,Peru Decaf,5lb,2268,coffee,https://flatlandcoffee.com/products/peru-decaf,2026-11-13
 flatlandcoffee.com:40639088787519,flatlandcoffee.com,7360600539199,Darkside,300g,300,coffee,https://flatlandcoffee.com/products/darkside,2026-11-13
@@ -44038,6 +44044,12 @@ jjbeancoffee.com:44584242610289,jjbeancoffee.com,7838993219697,Ethiopia Bekaka,3
 jjbeancoffee.com:44584242643057,jjbeancoffee.com,7838993219697,Ethiopia Bekaka,340g (12oz) / Cone,340,coffee,https://jjbeancoffee.com/products/ethiopia-bekaka,2026-09-19
 jjbeancoffee.com:44584242675825,jjbeancoffee.com,7838993219697,Ethiopia Bekaka,340g (12oz) / French Press / Flat Bottom Drip,340,coffee,https://jjbeancoffee.com/products/ethiopia-bekaka,2026-09-19
 jjbeancoffee.com:44584242708593,jjbeancoffee.com,7838993219697,Ethiopia Bekaka,340g (12oz) / Aeropress,340,coffee,https://jjbeancoffee.com/products/ethiopia-bekaka,2026-09-19
+jjbeancoffee.com:67618562998385,jjbeancoffee.com,15400269512817,Ethiopia Danche,340g (12oz) / Whole Bean,340,coffee,https://jjbeancoffee.com/products/ethiopia-danche-1,2026-12-05
+jjbeancoffee.com:67618563031153,jjbeancoffee.com,15400269512817,Ethiopia Danche,340g (12oz) / Percolator,340,coffee,https://jjbeancoffee.com/products/ethiopia-danche-1,2026-12-05
+jjbeancoffee.com:67618563063921,jjbeancoffee.com,15400269512817,Ethiopia Danche,340g (12oz) / Cold Brew,340,coffee,https://jjbeancoffee.com/products/ethiopia-danche-1,2026-12-05
+jjbeancoffee.com:67618563096689,jjbeancoffee.com,15400269512817,Ethiopia Danche,340g (12oz) / Cone,340,coffee,https://jjbeancoffee.com/products/ethiopia-danche-1,2026-12-05
+jjbeancoffee.com:67618563129457,jjbeancoffee.com,15400269512817,Ethiopia Danche,340g (12oz) / French Press / Flat Bottom Drip,340,coffee,https://jjbeancoffee.com/products/ethiopia-danche-1,2026-12-05
+jjbeancoffee.com:67618563162225,jjbeancoffee.com,15400269512817,Ethiopia Danche,340g (12oz) / Aeropress,340,coffee,https://jjbeancoffee.com/products/ethiopia-danche-1,2026-12-05
 jjbeancoffee.com:67705002590321,jjbeancoffee.com,7791631401073,JJ Bean 12oz Stainless Steel Tumbler,Red,340.2,drinkware,https://jjbeancoffee.com/products/jj-bean-12oz-stainless-steel-tumbler,2026-10-21
 jjbeancoffee.com:67705002623089,jjbeancoffee.com,7791631401073,JJ Bean 12oz Stainless Steel Tumbler,Altitude Blue,340.2,drinkware,https://jjbeancoffee.com/products/jj-bean-12oz-stainless-steel-tumbler,2026-10-21
 jjbeancoffee.com:67705002655857,jjbeancoffee.com,7791631401073,JJ Bean 12oz Stainless Steel Tumbler,Grey,340.2,drinkware,https://jjbeancoffee.com/products/jj-bean-12oz-stainless-steel-tumbler,2026-10-21
@@ -52234,6 +52246,8 @@ nemesis.coffee:53856942489781,nemesis.coffee,10699085217973,ESPRESSO | ETHIOPIA 
 nemesis.coffee:53916966879413,nemesis.coffee,10714288324789,Citrus Gingerbread Tart,,,syrup_food,https://www.nemesis.coffee/products/citrus-gingerbread-tart,2026-12-02
 nemesis.coffee:53916969337013,nemesis.coffee,10714288750773,Black Forest Danish,,,syrup_food,https://www.nemesis.coffee/products/black-forest-danish,2026-12-02
 nemesis.coffee:53916969533621,nemesis.coffee,10714288914613,Pear Ginger Twist,,,syrup_food,https://www.nemesis.coffee/products/pear-ginger-twist,2026-12-02
+nemesis.coffee:53944524341429,nemesis.coffee,10721289306293,HOLIDAY BLEND | Sugarplum,250g,250,coffee,https://www.nemesis.coffee/products/holiday-blend-sugarplum,2026-12-05
+nemesis.coffee:53944524374197,nemesis.coffee,10721289306293,HOLIDAY BLEND | Sugarplum,1kg,1000,coffee,https://www.nemesis.coffee/products/holiday-blend-sugarplum,2026-12-05
 noctcoffee.myshopify.com:46415774875897,noctcoffee.myshopify.com,8783434481913,Nocturne,250g,250,coffee,https://noctcoffee.myshopify.com/products/nocturne,2026-11-13
 noctcoffee.myshopify.com:46415774908665,noctcoffee.myshopify.com,8783434481913,Nocturne,2kg,2000,coffee,https://noctcoffee.myshopify.com/products/nocturne,2026-11-13
 noctcoffee.myshopify.com:46416187425017,noctcoffee.myshopify.com,8783626895609,Eclipse,250g,250,coffee,https://noctcoffee.myshopify.com/products/eclipse,2026-11-13
@@ -52642,6 +52656,11 @@ paquebot.ca:53002394173671,paquebot.ca,10394184876263,«DRIP BAG»: ÉTHIOPIEN N
 paquebot.ca:53003032592615,paquebot.ca,10394465829095,«DRIP BAG»: COLOMBIEN NATUREL,6,113,drip_bags,https://paquebot.ca/products/drip-bag-colombien-naturel,2026-12-01
 paquebot.ca:53003601838311,paquebot.ca,10394717290727,«DRIP BAG»: HONDURAS NATUREL,6,113,drip_bags,https://paquebot.ca/products/drip-bag-honduras-naturel-1,2026-12-01
 paquebot.ca:53079798710503,paquebot.ca,8420040573159,BRÉSIL - JOYEUX ROGER,2268g (5 livres),2268,coffee,https://paquebot.ca/products/bresil-joyeux-roger-naturel-340g,2026-12-01
+paquebot.ca:53291339776231,paquebot.ca,10450495144167,SANTA MARGARITA,300,300,coffee,https://paquebot.ca/products/santa-margarita,2026-12-05
+paquebot.ca:53316511891687,paquebot.ca,10453135032551,JEAN-GUY,300,300,coffee,https://paquebot.ca/products/jean-guy,2026-12-05
+paquebot.ca:53316722950375,paquebot.ca,10453150302439,ESPRESSO DANTE ST.,300,300,coffee,https://paquebot.ca/products/espresso-dante-st,2026-12-05
+paquebot.ca:53317128814823,paquebot.ca,10453179334887,ESPRESSO OLYMPUS,300,300,coffee,https://paquebot.ca/products/espresso-olympus,2026-12-05
+paquebot.ca:53317293867239,paquebot.ca,10453193523431,PBJ DEMI-CAF,300,300,coffee,https://paquebot.ca/products/pbj-demi-caf,2026-12-05
 paradigmspark.com:45027328589978,paradigmspark.com,8280630722714,Medium Roast Blend - Melody,300g,300,coffee,https://paradigmspark.com/products/medium-roast-blend,2026-11-13
 paradigmspark.com:45027328622746,paradigmspark.com,8280630722714,Medium Roast Blend - Melody,1kg,1000,coffee,https://paradigmspark.com/products/medium-roast-blend,2026-11-13
 paradigmspark.com:45027328655514,paradigmspark.com,8280630722714,Medium Roast Blend - Melody,5lb,2268,coffee,https://paradigmspark.com/products/medium-roast-blend,2026-11-13
@@ -57473,14 +57492,30 @@ regardcoffee.com:47417509937340,regardcoffee.com,9555725844668,Ethiopia - Kokose
 regardcoffee.com:47417509970108,regardcoffee.com,9555725844668,Ethiopia - Kokose,Medium (V60),200,coffee,https://www.regardcoffee.com/products/ethiopia-kokose,2026-09-07
 regardcoffee.com:47417510002876,regardcoffee.com,9555725844668,Ethiopia - Kokose,Coarse (French Press or Chemex),200,coffee,https://www.regardcoffee.com/products/ethiopia-kokose,2026-09-07
 regardcoffee.com:47417510035644,regardcoffee.com,9555725844668,Ethiopia - Kokose,Fine (Moka Pot or Aeropress),200,coffee,https://www.regardcoffee.com/products/ethiopia-kokose,2026-09-07
-regardcoffee.com:71183554871484,regardcoffee.com,15227150532796,Brazil - Paulo Nelci (Replacing Bairro),300g / Whole Bean,300,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
-regardcoffee.com:71183554904252,regardcoffee.com,15227150532796,Brazil - Paulo Nelci (Replacing Bairro),300g / Medium (V60),300,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
-regardcoffee.com:71183554937020,regardcoffee.com,15227150532796,Brazil - Paulo Nelci (Replacing Bairro),300g / Coarse (French Press or Chemex),300,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
-regardcoffee.com:71183554969788,regardcoffee.com,15227150532796,Brazil - Paulo Nelci (Replacing Bairro),300g / Fine (Moka Pot or Aeropress),300,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
-regardcoffee.com:71183555002556,regardcoffee.com,15227150532796,Brazil - Paulo Nelci (Replacing Bairro),5lb / Whole Bean,2268,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
-regardcoffee.com:71183555035324,regardcoffee.com,15227150532796,Brazil - Paulo Nelci (Replacing Bairro),5lb / Medium (V60),2268,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
-regardcoffee.com:71183555068092,regardcoffee.com,15227150532796,Brazil - Paulo Nelci (Replacing Bairro),5lb / Coarse (French Press or Chemex),2268,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
-regardcoffee.com:71183555100860,regardcoffee.com,15227150532796,Brazil - Paulo Nelci (Replacing Bairro),5lb / Fine (Moka Pot or Aeropress),2268,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
+regardcoffee.com:71183549726908,regardcoffee.com,15227150041276,Ethiopia - Raro,Whole Bean,200,coffee,https://www.regardcoffee.com/products/ethiopia-raro,2026-12-05
+regardcoffee.com:71183549759676,regardcoffee.com,15227150041276,Ethiopia - Raro,Medium (V60),200,coffee,https://www.regardcoffee.com/products/ethiopia-raro,2026-12-05
+regardcoffee.com:71183549792444,regardcoffee.com,15227150041276,Ethiopia - Raro,Coarse (French Press or Chemex),200,coffee,https://www.regardcoffee.com/products/ethiopia-raro,2026-12-05
+regardcoffee.com:71183549825212,regardcoffee.com,15227150041276,Ethiopia - Raro,Fine (Moka Pot or Aeropress),200,coffee,https://www.regardcoffee.com/products/ethiopia-raro,2026-12-05
+regardcoffee.com:71183554871484,regardcoffee.com,15227150532796,Brazil - Natalia Brito (Replacing Bairro),300g / Whole Bean,300,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
+regardcoffee.com:71183554904252,regardcoffee.com,15227150532796,Brazil - Natalia Brito (Replacing Bairro),300g / Medium (V60),300,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
+regardcoffee.com:71183554937020,regardcoffee.com,15227150532796,Brazil - Natalia Brito (Replacing Bairro),300g / Coarse (French Press or Chemex),300,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
+regardcoffee.com:71183554969788,regardcoffee.com,15227150532796,Brazil - Natalia Brito (Replacing Bairro),300g / Fine (Moka Pot or Aeropress),300,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
+regardcoffee.com:71183555002556,regardcoffee.com,15227150532796,Brazil - Natalia Brito (Replacing Bairro),5lb / Whole Bean,2268,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
+regardcoffee.com:71183555035324,regardcoffee.com,15227150532796,Brazil - Natalia Brito (Replacing Bairro),5lb / Medium (V60),2268,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
+regardcoffee.com:71183555068092,regardcoffee.com,15227150532796,Brazil - Natalia Brito (Replacing Bairro),5lb / Coarse (French Press or Chemex),2268,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
+regardcoffee.com:71183555100860,regardcoffee.com,15227150532796,Brazil - Natalia Brito (Replacing Bairro),5lb / Fine (Moka Pot or Aeropress),2268,coffee,https://www.regardcoffee.com/products/brazil-paulo-nelci,2026-11-20
+regardcoffee.com:71183557066940,regardcoffee.com,15227151614140,Ethiopia - Dur Feres,300g / Whole Bean,300,coffee,https://www.regardcoffee.com/products/ethiopia-dur-feres,2026-12-05
+regardcoffee.com:71183557099708,regardcoffee.com,15227151614140,Ethiopia - Dur Feres,300g / Medium (V60),300,coffee,https://www.regardcoffee.com/products/ethiopia-dur-feres,2026-12-05
+regardcoffee.com:71183557132476,regardcoffee.com,15227151614140,Ethiopia - Dur Feres,300g / Coarse (French Press or Chemex),300,coffee,https://www.regardcoffee.com/products/ethiopia-dur-feres,2026-12-05
+regardcoffee.com:71183557165244,regardcoffee.com,15227151614140,Ethiopia - Dur Feres,300g / Fine (Moka Pot or Aeropress),300,coffee,https://www.regardcoffee.com/products/ethiopia-dur-feres,2026-12-05
+regardcoffee.com:71183557198012,regardcoffee.com,15227151614140,Ethiopia - Dur Feres,5lb / Whole Bean,2268,coffee,https://www.regardcoffee.com/products/ethiopia-dur-feres,2026-12-05
+regardcoffee.com:71183557230780,regardcoffee.com,15227151614140,Ethiopia - Dur Feres,5lb / Medium (V60),2268,coffee,https://www.regardcoffee.com/products/ethiopia-dur-feres,2026-12-05
+regardcoffee.com:71183557263548,regardcoffee.com,15227151614140,Ethiopia - Dur Feres,5lb / Coarse (French Press or Chemex),2268,coffee,https://www.regardcoffee.com/products/ethiopia-dur-feres,2026-12-05
+regardcoffee.com:71183557296316,regardcoffee.com,15227151614140,Ethiopia - Dur Feres,5lb / Fine (Moka Pot or Aeropress),2268,coffee,https://www.regardcoffee.com/products/ethiopia-dur-feres,2026-12-05
+regardcoffee.com:71183567880380,regardcoffee.com,15227158986940,Costa Rica - Gutierrez and Vargas,Whole Bean,200,coffee,https://www.regardcoffee.com/products/costa-rica-gutierrez-and-vargas,2026-12-05
+regardcoffee.com:71183567913148,regardcoffee.com,15227158986940,Costa Rica - Gutierrez and Vargas,Medium (V60),200,coffee,https://www.regardcoffee.com/products/costa-rica-gutierrez-and-vargas,2026-12-05
+regardcoffee.com:71183567945916,regardcoffee.com,15227158986940,Costa Rica - Gutierrez and Vargas,Coarse (French Press or Chemex),200,coffee,https://www.regardcoffee.com/products/costa-rica-gutierrez-and-vargas,2026-12-05
+regardcoffee.com:71183567978684,regardcoffee.com,15227158986940,Costa Rica - Gutierrez and Vargas,Fine (Moka Pot or Aeropress),200,coffee,https://www.regardcoffee.com/products/costa-rica-gutierrez-and-vargas,2026-12-05
 reunioncoffeeroasters.com:11368867142,reunioncoffeeroasters.com,299039911,Flavoured Coffee,French Caramel / Soft Pods,500,pods,https://reunioncoffeeroasters.com/products/medium-roast-flavored-coffee,2026-11-13
 reunioncoffeeroasters.com:26538490502,reunioncoffeeroasters.com,8079403526,Flagship,12 oz,340.2,coffee,https://reunioncoffeeroasters.com/products/flagship,2026-11-13
 reunioncoffeeroasters.com:26538490566,reunioncoffeeroasters.com,8079403526,Flagship,2 lbs,907.2,coffee,https://reunioncoffeeroasters.com/products/flagship,2026-11-13
@@ -58866,6 +58901,12 @@ revolvercoffee.ca:68314744619327,revolvercoffee.ca,10171021394239,*Every Coffee 
 revolvercoffee.ca:68314744652095,revolvercoffee.ca,10171021394239,*Every Coffee from 2026 Advent*,Day 21 / 250g,250,bundle,https://revolvercoffee.ca/products/every-coffee-from-2025-advent,2026-12-03
 revolvercoffee.ca:68314744684863,revolvercoffee.ca,10171021394239,*Every Coffee from 2026 Advent*,Day 22 / 250g,250,bundle,https://revolvercoffee.ca/products/every-coffee-from-2025-advent,2026-12-03
 revolvercoffee.ca:68314744717631,revolvercoffee.ca,10171021394239,*Every Coffee from 2026 Advent*,Day 23 / 200g,200,bundle,https://revolvercoffee.ca/products/every-coffee-from-2025-advent,2026-12-03
+revolvercoffee.ca:68334553792831,revolvercoffee.ca,15618915696959,Coffee Collective Julkaffe *Washed Filter*,,250,coffee,https://revolvercoffee.ca/products/coffee-collective-julkaffe-washed-filter,2026-12-05
+revolvercoffee.ca:68334789722431,revolvercoffee.ca,15618950955327,Coffee Collective Kenya Kieni *Washed Filter*,,250,coffee,https://revolvercoffee.ca/products/coffee-collective-kenya-kieni-washed-filter,2026-12-05
+revolvercoffee.ca:68334809317695,revolvercoffee.ca,15618961998143,Coffee Collective Bolivia Takesi Geisha Peaberry *Washed Filter*,,250,coffee,https://revolvercoffee.ca/products/coffee-collective-bolivia-takesi-geisha-peaberry-washed-filter,2026-12-05
+revolvercoffee.ca:68334870069567,revolvercoffee.ca,15618993914175,Coffee Collective *Steeped Ready To Brew 6 Packs*,,250,drip_bags,https://revolvercoffee.ca/products/coffee-collective-steeped-ready-to-brew-6-packs,2026-12-05
+revolvercoffee.ca:68336563683647,revolvercoffee.ca,15619865805119,DAK Little Orange *Natural Filter*,,250,coffee,https://revolvercoffee.ca/products/dak-little-orange-natural-filter,2026-12-05
+revolvercoffee.ca:68336643670335,revolvercoffee.ca,15619900014911,DAK Tutti Frutti *Peach + Strawberry Infused + Washed + Natural Espresso*,,250,coffee,https://revolvercoffee.ca/products/dak-tutti-frutti-peach-strawberry-infused-washed-natural-espresso,2026-12-05
 rocanini.com:10300282629,rocanini.com,3524755653,THE TWIST Blend Organic,8oz/225g,226.8,coffee,https://www.rocanini.com/products/the-twist-blend,2023-11-28
 rocanini.com:10302152005,rocanini.com,90736701,Gift Card - physical card for Cafe,$50,,gift_card,https://www.rocanini.com/products/giftcard,2023-11-28
 rocanini.com:10302159813,rocanini.com,90736701,Gift Card - physical card for Cafe,$100,,gift_card,https://www.rocanini.com/products/giftcard,2023-11-28
@@ -62233,10 +62274,10 @@ roguewavecoffee.ca:62788324557171,roguewavecoffee.ca,15357665411443,Colombia - L
 roguewavecoffee.ca:62788656365939,roguewavecoffee.ca,4474445496371,Gift Card - ONLINE & IN-STORE,$130.00 CAD,,gift_card,https://www.roguewavecoffee.ca/products/gift-card,2026-10-26
 roguewavecoffee.ca:62792290074995,roguewavecoffee.ca,15359155077491,Costa Rica - Finca Abejonal Geisha | Black Honey - Archived,200g,200,coffee,https://www.roguewavecoffee.ca/products/costa-rica-finca-abejonal-geisha-black-honey,2026-05-01
 roguewavecoffee.ca:62792290107763,roguewavecoffee.ca,15359155077491,Costa Rica - Finca Abejonal Geisha | Black Honey - Archived,40g,40,coffee,https://www.roguewavecoffee.ca/products/costa-rica-finca-abejonal-geisha-black-honey,2026-05-01
-roguewavecoffee.ca:62796225905011,roguewavecoffee.ca,15360989364595,Colombia - El Vergel Condor Decaf 2026,340g,340,coffee,https://www.roguewavecoffee.ca/products/colombia-el-vergel-condor-decaf-2026,2026-05-01
-roguewavecoffee.ca:62796225937779,roguewavecoffee.ca,15360989364595,Colombia - El Vergel Condor Decaf 2026,1 KG,1000,coffee,https://www.roguewavecoffee.ca/products/colombia-el-vergel-condor-decaf-2026,2026-05-01
-roguewavecoffee.ca:62796225970547,roguewavecoffee.ca,15360989364595,Colombia - El Vergel Condor Decaf 2026,2.5 KG,2500,coffee,https://www.roguewavecoffee.ca/products/colombia-el-vergel-condor-decaf-2026,2026-05-01
-roguewavecoffee.ca:62796226003315,roguewavecoffee.ca,15360989364595,Colombia - El Vergel Condor Decaf 2026,40g SAMPLE,40,coffee,https://www.roguewavecoffee.ca/products/colombia-el-vergel-condor-decaf-2026,2026-05-01
+roguewavecoffee.ca:62796225905011,roguewavecoffee.ca,15360989364595,Colombia - El Vergel Condor Decaf,340 g,340,coffee,https://www.roguewavecoffee.ca/products/colombia-el-vergel-condor-decaf-2026,2026-05-01
+roguewavecoffee.ca:62796225937779,roguewavecoffee.ca,15360989364595,Colombia - El Vergel Condor Decaf,1 kg,1000,coffee,https://www.roguewavecoffee.ca/products/colombia-el-vergel-condor-decaf-2026,2026-05-01
+roguewavecoffee.ca:62796225970547,roguewavecoffee.ca,15360989364595,Colombia - El Vergel Condor Decaf,2.5 kg,2500,coffee,https://www.roguewavecoffee.ca/products/colombia-el-vergel-condor-decaf-2026,2026-05-01
+roguewavecoffee.ca:62796226003315,roguewavecoffee.ca,15360989364595,Colombia - El Vergel Condor Decaf,40 g,40,coffee,https://www.roguewavecoffee.ca/products/colombia-el-vergel-condor-decaf-2026,2026-05-01
 roguewavecoffee.ca:62798535229811,roguewavecoffee.ca,15362101838195,Panama - Abu Geisha GW-3155 | Washed - 100g - Archived,100G,100,coffee,https://www.roguewavecoffee.ca/products/panama-abu-geisha-gw-3155-washed-100g,2026-05-02
 roguewavecoffee.ca:62798582710643,roguewavecoffee.ca,15362120057203,Ethiopia - Bekele Yutute | Anaerobic Natural - Archived,250g,250,coffee,https://www.roguewavecoffee.ca/products/ethiopia-bekele-yutute-anaerobic-natural,2026-05-05
 roguewavecoffee.ca:62798582743411,roguewavecoffee.ca,15362120057203,Ethiopia - Bekele Yutute | Anaerobic Natural - Archived,40 g,40,coffee,https://www.roguewavecoffee.ca/products/ethiopia-bekele-yutute-anaerobic-natural,2026-05-05
@@ -62679,10 +62720,10 @@ roguewavecoffee.ca:67005720002931,roguewavecoffee.ca,15573889352051,ORIGAMI - Se
 roguewavecoffee.ca:67005720035699,roguewavecoffee.ca,15573889352051,ORIGAMI - Set of 3 Flavour Cups,Pink / Medium,,drinkware,https://www.roguewavecoffee.ca/products/origami-set-of-3-flavour-cups,2026-10-14
 roguewavecoffee.ca:67005974118771,roguewavecoffee.ca,15574013378931,Cascara Dried Coffee Cherry - Costa Rica,50g,50,coffee,https://www.roguewavecoffee.ca/products/cascara-dried-coffee-cherry-costa-rica,2026-10-08
 roguewavecoffee.ca:67005974151539,roguewavecoffee.ca,15574013378931,Cascara Dried Coffee Cherry - Costa Rica,300g,300,coffee,https://www.roguewavecoffee.ca/products/cascara-dried-coffee-cherry-costa-rica,2026-10-08
-roguewavecoffee.ca:67006115971443,roguewavecoffee.ca,15574046409075,Colombia - La Roma Emmanuel Enciso | Washed,340g,340,coffee,https://www.roguewavecoffee.ca/products/colombia-la-roma-emmanuel-enciso-washed,2026-10-01
-roguewavecoffee.ca:67006116004211,roguewavecoffee.ca,15574046409075,Colombia - La Roma Emmanuel Enciso | Washed,1kg,1000,coffee,https://www.roguewavecoffee.ca/products/colombia-la-roma-emmanuel-enciso-washed,2026-10-01
-roguewavecoffee.ca:67006116036979,roguewavecoffee.ca,15574046409075,Colombia - La Roma Emmanuel Enciso | Washed,2.5kg,2500,coffee,https://www.roguewavecoffee.ca/products/colombia-la-roma-emmanuel-enciso-washed,2026-10-01
-roguewavecoffee.ca:67006116069747,roguewavecoffee.ca,15574046409075,Colombia - La Roma Emmanuel Enciso | Washed,40g,40,coffee,https://www.roguewavecoffee.ca/products/colombia-la-roma-emmanuel-enciso-washed,2026-10-01
+roguewavecoffee.ca:67006115971443,roguewavecoffee.ca,15574046409075,Colombia - La Roma Emmanuel Enciso | Washed,340 g,340,coffee,https://www.roguewavecoffee.ca/products/colombia-la-roma-emmanuel-enciso-washed,2026-10-01
+roguewavecoffee.ca:67006116004211,roguewavecoffee.ca,15574046409075,Colombia - La Roma Emmanuel Enciso | Washed,1 kg,1000,coffee,https://www.roguewavecoffee.ca/products/colombia-la-roma-emmanuel-enciso-washed,2026-10-01
+roguewavecoffee.ca:67006116036979,roguewavecoffee.ca,15574046409075,Colombia - La Roma Emmanuel Enciso | Washed,2.5 kg,2500,coffee,https://www.roguewavecoffee.ca/products/colombia-la-roma-emmanuel-enciso-washed,2026-10-01
+roguewavecoffee.ca:67006116069747,roguewavecoffee.ca,15574046409075,Colombia - La Roma Emmanuel Enciso | Washed,40 g,40,coffee,https://www.roguewavecoffee.ca/products/colombia-la-roma-emmanuel-enciso-washed,2026-10-01
 roguewavecoffee.ca:67006128750963,roguewavecoffee.ca,15574048538995,Colombia - Laderas del Tapias | Catiope Natural 2026 - Archived,340g,340,coffee,https://www.roguewavecoffee.ca/products/colombia-laderas-del-tapias-catiope-natural-2026,2026-10-01
 roguewavecoffee.ca:67006128783731,roguewavecoffee.ca,15574048538995,Colombia - Laderas del Tapias | Catiope Natural 2026 - Archived,1kg,1000,coffee,https://www.roguewavecoffee.ca/products/colombia-laderas-del-tapias-catiope-natural-2026,2026-10-01
 roguewavecoffee.ca:67006128816499,roguewavecoffee.ca,15574048538995,Colombia - Laderas del Tapias | Catiope Natural 2026 - Archived,2.5kg,2500,coffee,https://www.roguewavecoffee.ca/products/colombia-laderas-del-tapias-catiope-natural-2026,2026-10-01
@@ -62733,10 +62774,10 @@ roguewavecoffee.ca:67159720722803,roguewavecoffee.ca,15606546006387,OREA - STAC 
 roguewavecoffee.ca:67166456873331,roguewavecoffee.ca,15608057364851,Panama - Carmen Palomar Estate Lot 3 Geisha | Washed - 100g,100g,100,coffee,https://www.roguewavecoffee.ca/products/panama-finca-carmen-palomar-estate-lot-3-geisha-washed-100g,2026-10-23
 roguewavecoffee.ca:67173522866547,roguewavecoffee.ca,15609137201523,Ethiopia - Demeka Becha Bona Zuria - Fermented Washed - Archived,250g,250,coffee,https://www.roguewavecoffee.ca/products/ethiopia-demeka-becha-bona-zuria-fermented-washed,2026-10-23
 roguewavecoffee.ca:67173522964851,roguewavecoffee.ca,15609137201523,Ethiopia - Demeka Becha Bona Zuria - Fermented Washed - Archived,40g,40,coffee,https://www.roguewavecoffee.ca/products/ethiopia-demeka-becha-bona-zuria-fermented-washed,2026-10-23
-roguewavecoffee.ca:67173684019571,roguewavecoffee.ca,15609158926707,Brazil - Daterra Full Bloom - Tree-Dried Natural (2026),340g,340,coffee,https://www.roguewavecoffee.ca/products/brazil-daterra-full-bloom-tree-dried-natural-2026,2026-10-23
-roguewavecoffee.ca:67173684052339,roguewavecoffee.ca,15609158926707,Brazil - Daterra Full Bloom - Tree-Dried Natural (2026),1kg,1000,coffee,https://www.roguewavecoffee.ca/products/brazil-daterra-full-bloom-tree-dried-natural-2026,2026-10-23
-roguewavecoffee.ca:67173684085107,roguewavecoffee.ca,15609158926707,Brazil - Daterra Full Bloom - Tree-Dried Natural (2026),2.5kg,2500,coffee,https://www.roguewavecoffee.ca/products/brazil-daterra-full-bloom-tree-dried-natural-2026,2026-10-23
-roguewavecoffee.ca:67173699748211,roguewavecoffee.ca,15609158926707,Brazil - Daterra Full Bloom - Tree-Dried Natural (2026),40g,40,coffee,https://www.roguewavecoffee.ca/products/brazil-daterra-full-bloom-tree-dried-natural-2026,2026-10-23
+roguewavecoffee.ca:67173684019571,roguewavecoffee.ca,15609158926707,Brazil - Daterra Full Bloom - Tree-Dried Natural (2026),340 g,340,coffee,https://www.roguewavecoffee.ca/products/brazil-daterra-full-bloom-tree-dried-natural-2026,2026-10-23
+roguewavecoffee.ca:67173684052339,roguewavecoffee.ca,15609158926707,Brazil - Daterra Full Bloom - Tree-Dried Natural (2026),1 kg,1000,coffee,https://www.roguewavecoffee.ca/products/brazil-daterra-full-bloom-tree-dried-natural-2026,2026-10-23
+roguewavecoffee.ca:67173684085107,roguewavecoffee.ca,15609158926707,Brazil - Daterra Full Bloom - Tree-Dried Natural (2026),2.5 kg,2500,coffee,https://www.roguewavecoffee.ca/products/brazil-daterra-full-bloom-tree-dried-natural-2026,2026-10-23
+roguewavecoffee.ca:67173699748211,roguewavecoffee.ca,15609158926707,Brazil - Daterra Full Bloom - Tree-Dried Natural (2026),40 g,40,coffee,https://www.roguewavecoffee.ca/products/brazil-daterra-full-bloom-tree-dried-natural-2026,2026-10-23
 roguewavecoffee.ca:67182391984499,roguewavecoffee.ca,15610732937587,Ethiopia - Gutiti Yirgacheffe | Natural (2026) - Archived,340g,340,coffee,https://www.roguewavecoffee.ca/products/ethiopia-gutiti-yirgacheffe-natural-2026,2026-10-24
 roguewavecoffee.ca:67182392017267,roguewavecoffee.ca,15610732937587,Ethiopia - Gutiti Yirgacheffe | Natural (2026) - Archived,1kg,1000,coffee,https://www.roguewavecoffee.ca/products/ethiopia-gutiti-yirgacheffe-natural-2026,2026-10-24
 roguewavecoffee.ca:67182392050035,roguewavecoffee.ca,15610732937587,Ethiopia - Gutiti Yirgacheffe | Natural (2026) - Archived,2.5kg,2500,coffee,https://www.roguewavecoffee.ca/products/ethiopia-gutiti-yirgacheffe-natural-2026,2026-10-24
@@ -62771,7 +62812,7 @@ roguewavecoffee.ca:67355202716019,roguewavecoffee.ca,15650057453939,Guatemala - 
 roguewavecoffee.ca:67355224867187,roguewavecoffee.ca,15650060992883,Panama - Carmen Palomar Estate Lot 6 Geisha | Natural - 100g,100 g,100,coffee,https://www.roguewavecoffee.ca/products/panama-carmen-palomar-estate-lot-6-geisha-natural-100g,2026-11-12
 roguewavecoffee.ca:67387323744627,roguewavecoffee.ca,6757751423027,Third Wave Water - Espresso Profile,1 Gallon,150,equipment,https://www.roguewavecoffee.ca/products/third-wave-water-espresso-profile,2026-11-13
 roguewavecoffee.ca:67387323777395,roguewavecoffee.ca,6757751423027,Third Wave Water - Espresso Profile,2 Liter,150,equipment,https://www.roguewavecoffee.ca/products/third-wave-water-espresso-profile,2026-11-13
-roguewavecoffee.ca:67398682182003,roguewavecoffee.ca,15663527231859,[PRE-ORDER] Coffee Gift Box,,,bundle,https://www.roguewavecoffee.ca/products/pre-order-coffee-gift-box-6x-coffees-440g-gift-box,2026-11-15
+roguewavecoffee.ca:67398682182003,roguewavecoffee.ca,15663527231859,Coffee Gift Box,,,bundle,https://www.roguewavecoffee.ca/products/pre-order-coffee-gift-box-6x-coffees-440g-gift-box,2026-11-15
 roguewavecoffee.ca:67440928620915,roguewavecoffee.ca,15674128105843,Colombia - Las Margaritas Geisha | Honey - 100g,100 g,100,coffee,https://www.roguewavecoffee.ca/products/colombia-las-margaritas-geisha-honey-100g,2026-11-18
 roguewavecoffee.ca:67461351801203,roguewavecoffee.ca,15679312429427,Ethiopia - Hanan Million Getachew | Natural,250 g,250,coffee,https://www.roguewavecoffee.ca/products/ethiopia-hanan-million-getachew-natural,2026-11-20
 roguewavecoffee.ca:67461351833971,roguewavecoffee.ca,15679312429427,Ethiopia - Hanan Million Getachew | Natural,40 g,40,coffee,https://www.roguewavecoffee.ca/products/ethiopia-hanan-million-getachew-natural,2026-11-20
@@ -67428,18 +67469,18 @@ sorellina.ca:47494944030919,sorellina.ca,8912471130311,The Queen Lot#6 -  Costa 
 sorellina.ca:67819515510983,sorellina.ca,15387453882567,Seasoning Beans,1lb,453.6,seasoning,https://sorellina.ca/products/seasoning-beans,2026-11-13
 sorellina.ca:67819655364807,sorellina.ca,15387511324871,Roasters Choice,Single Origin 227g,227,coffee,https://sorellina.ca/products/roasters-choice,2026-11-13
 sorellina.ca:67819655397575,sorellina.ca,15387511324871,Roasters Choice,Brewer's Series 100g,100,coffee,https://sorellina.ca/products/roasters-choice,2026-11-13
-sorellina.ca:68198766903495,sorellina.ca,15464071626951,"Cafe Don Benjie ""Mandarino 01"" -  Panama - Pink Bourbon Washed",100g,100,service,https://sorellina.ca/products/baru-black-mountain-panama-washed-mossto,2026-11-13
-sorellina.ca:68198766936263,sorellina.ca,15464071626951,"Cafe Don Benjie ""Mandarino 01"" -  Panama - Pink Bourbon Washed",227g,227,service,https://sorellina.ca/products/baru-black-mountain-panama-washed-mossto,2026-11-13
-sorellina.ca:68198766969031,sorellina.ca,15464071626951,"Cafe Don Benjie ""Mandarino 01"" -  Panama - Pink Bourbon Washed",1lb,453.6,service,https://sorellina.ca/products/baru-black-mountain-panama-washed-mossto,2026-11-13
+sorellina.ca:68198766903495,sorellina.ca,15464071626951,"LAST CALL Cafe Don Benjie ""Mandarino 01"" -  Panama - Pink Bourbon Washed",100g,100,service,https://sorellina.ca/products/baru-black-mountain-panama-washed-mossto,2026-11-13
+sorellina.ca:68198766936263,sorellina.ca,15464071626951,"LAST CALL Cafe Don Benjie ""Mandarino 01"" -  Panama - Pink Bourbon Washed",227g,227,service,https://sorellina.ca/products/baru-black-mountain-panama-washed-mossto,2026-11-13
+sorellina.ca:68198766969031,sorellina.ca,15464071626951,"LAST CALL Cafe Don Benjie ""Mandarino 01"" -  Panama - Pink Bourbon Washed",1lb,453.6,service,https://sorellina.ca/products/baru-black-mountain-panama-washed-mossto,2026-11-13
 sorellina.ca:68235864277191,sorellina.ca,15473351393479,Yabitu Koba - Ethiopia - Washed,227g,227,coffee,https://sorellina.ca/products/ndiani-nyeri-kenya-natural-copy,2026-11-13
 sorellina.ca:68235864309959,sorellina.ca,15473351393479,Yabitu Koba - Ethiopia - Washed,2 lb,907.2,coffee,https://sorellina.ca/products/ndiani-nyeri-kenya-natural-copy,2026-11-13
 sorellina.ca:68235864342727,sorellina.ca,15473351393479,Yabitu Koba - Ethiopia - Washed,5 lb,2268,coffee,https://sorellina.ca/products/ndiani-nyeri-kenya-natural-copy,2026-11-13
 sorellina.ca:68920500945095,sorellina.ca,15552525238471,Bad Santa - Costa Rica- Washed,227g,227,coffee,https://sorellina.ca/products/bad-santa-costa-rica-washed,2026-11-28
 sorellina.ca:68920500977863,sorellina.ca,15552525238471,Bad Santa - Costa Rica- Washed,2 lb,907.2,coffee,https://sorellina.ca/products/bad-santa-costa-rica-washed,2026-11-28
 sorellina.ca:68920501010631,sorellina.ca,15552525238471,Bad Santa - Costa Rica- Washed,5 lb,2268,coffee,https://sorellina.ca/products/bad-santa-costa-rica-washed,2026-11-28
-sorellina.ca:68964690559175,sorellina.ca,15562531766471,Super Wush  - Ethiopia - Natural,227g,227,coffee,https://sorellina.ca/products/super-wush-ethiopia-natural,2026-12-02
-sorellina.ca:68964690591943,sorellina.ca,15562531766471,Super Wush  - Ethiopia - Natural,2lb,907.2,coffee,https://sorellina.ca/products/super-wush-ethiopia-natural,2026-12-02
-sorellina.ca:68964690624711,sorellina.ca,15562531766471,Super Wush  - Ethiopia - Natural,5lb,2268,coffee,https://sorellina.ca/products/super-wush-ethiopia-natural,2026-12-02
+sorellina.ca:68964690559175,sorellina.ca,15562531766471,Super Wush - Ethiopia - Natural,227g,227,coffee,https://sorellina.ca/products/super-wush-ethiopia-natural,2026-12-02
+sorellina.ca:68964690591943,sorellina.ca,15562531766471,Super Wush - Ethiopia - Natural,2lb,907.2,coffee,https://sorellina.ca/products/super-wush-ethiopia-natural,2026-12-02
+sorellina.ca:68964690624711,sorellina.ca,15562531766471,Super Wush - Ethiopia - Natural,5lb,2268,coffee,https://sorellina.ca/products/super-wush-ethiopia-natural,2026-12-02
 stereocoffee.com:17852935045187,stereocoffee.com,1917432660035,Analog Espresso,5lb Bag / Whole Bean,2268,coffee,https://stereocoffee.com/products/analog-espresso,2023-11-23
 stereocoffee.com:18000763519043,stereocoffee.com,1928556740675,Not So Dark Roast,5lb / Whole Bean,2268,coffee,https://stereocoffee.com/products/not-so-dark-roast,2023-11-23
 stereocoffee.com:18000801497155,stereocoffee.com,1928558051395,Echo Espresso,5lb Bag / Whole Bean,2268,coffee,https://stereocoffee.com/products/echo-espresso,2023-11-23
@@ -70362,6 +70403,7 @@ thombargen.com:50057156133002,thombargen.com,9264964239498,Ernesto Yamamoto Espr
 thombargen.com:50111946981514,thombargen.com,9279202001034,Kamagogo AA - Kenya - 300g,,300,coffee,https://www.thombargen.com/products/kamagogo-aa-kenya-300g,2026-09-01
 thombargen.com:72121422676106,thombargen.com,16363253465226,Wasa Sidama - Ethiopia - 300g,,300,coffee,https://www.thombargen.com/products/wasa-sidama-ethiopia-300g,2026-11-18
 thombargen.com:72358270009482,thombargen.com,16408987533450,Kiunyu AA - Kenya - 300g,,300,coffee,https://www.thombargen.com/products/kiunyu-aa-kenya-300g,2026-11-27
+thombargen.com:72483321479306,thombargen.com,16446128128138,Huehuetenango - Guatemala - 300g,,300,coffee,https://www.thombargen.com/products/huehuetenango-guatemala-300g,2026-12-05
 trafficcoffee.com:16025429475394,trafficcoffee.com,1943356833858,Milkshake Espresso,300g,300,coffee,https://www.trafficcoffee.com/products/milkshakeespresso,2023-11-23
 trafficcoffee.com:16025429508162,trafficcoffee.com,1943356833858,Milkshake Espresso,5lb,2268,coffee,https://www.trafficcoffee.com/products/milkshakeespresso,2023-11-23
 trafficcoffee.com:16025451888706,trafficcoffee.com,1943359946818,Dante Street Espresso,300g,300,coffee,https://www.trafficcoffee.com/products/dante-street,2023-11-23
@@ -70865,6 +70907,12 @@ trafficcoffee.com:45561175736386,trafficcoffee.com,8459515461698,NGUISSE NARE,5l
 trafficcoffee.com:45561197363266,trafficcoffee.com,8459524931650,NGUISSE KEYAMO,300g,300,coffee,https://www.trafficcoffee.com/products/nguisse-keyamo,2026-10-31
 trafficcoffee.com:45561197396034,trafficcoffee.com,8459524931650,NGUISSE KEYAMO,2lb,907.2,coffee,https://www.trafficcoffee.com/products/nguisse-keyamo,2026-10-31
 trafficcoffee.com:45561197428802,trafficcoffee.com,8459524931650,NGUISSE KEYAMO,5lb,2268,coffee,https://www.trafficcoffee.com/products/nguisse-keyamo,2026-10-31
+trafficcoffee.com:45561725681730,trafficcoffee.com,8459718885442,𝕞𝕠𝕟𝕥𝕣𝕖𝕒𝕝 𝕓𝕪 𝕥𝕣𝕒𝕗𝕗𝕚𝕔,300g,300,coffee,https://www.trafficcoffee.com/products/𝕞𝕠𝕟𝕥𝕣𝕖𝕒𝕝-𝕓𝕪-𝕥𝕣𝕒𝕗𝕗𝕚𝕔,2026-12-05
+trafficcoffee.com:45561725714498,trafficcoffee.com,8459718885442,𝕞𝕠𝕟𝕥𝕣𝕖𝕒𝕝 𝕓𝕪 𝕥𝕣𝕒𝕗𝕗𝕚𝕔,2lb,907.2,coffee,https://www.trafficcoffee.com/products/𝕞𝕠𝕟𝕥𝕣𝕖𝕒𝕝-𝕓𝕪-𝕥𝕣𝕒𝕗𝕗𝕚𝕔,2026-12-05
+trafficcoffee.com:45561725747266,trafficcoffee.com,8459718885442,𝕞𝕠𝕟𝕥𝕣𝕖𝕒𝕝 𝕓𝕪 𝕥𝕣𝕒𝕗𝕗𝕚𝕔,5lb,2268,coffee,https://www.trafficcoffee.com/products/𝕞𝕠𝕟𝕥𝕣𝕖𝕒𝕝-𝕓𝕪-𝕥𝕣𝕒𝕗𝕗𝕚𝕔,2026-12-05
+trafficcoffee.com:45561842532418,trafficcoffee.com,8459733139522,"PINEAPPLE EXPRESS ""3-WAY"" 😶‍🌫️",300g,300,coffee,https://www.trafficcoffee.com/products/pineapple-express-3-way-trifekta-😶‍🌫️,2026-12-05
+trafficcoffee.com:45561842565186,trafficcoffee.com,8459733139522,"PINEAPPLE EXPRESS ""3-WAY"" 😶‍🌫️",2lb,907.2,coffee,https://www.trafficcoffee.com/products/pineapple-express-3-way-trifekta-😶‍🌫️,2026-12-05
+trafficcoffee.com:45561842597954,trafficcoffee.com,8459733139522,"PINEAPPLE EXPRESS ""3-WAY"" 😶‍🌫️",5lb,2268,coffee,https://www.trafficcoffee.com/products/pineapple-express-3-way-trifekta-😶‍🌫️,2026-12-05
 trafficcoffee.com:45562689454146,trafficcoffee.com,8459895930946,COFFEE OF BRAYAN 🦶,300g,300,coffee,https://www.trafficcoffee.com/products/coffee-of-brayan-le-cafe-de-brayan-alvear,2026-11-21
 trafficcoffee.com:45562689486914,trafficcoffee.com,8459895930946,COFFEE OF BRAYAN 🦶,2lb,907.2,coffee,https://www.trafficcoffee.com/products/coffee-of-brayan-le-cafe-de-brayan-alvear,2026-11-21
 trafficcoffee.com:45562689519682,trafficcoffee.com,8459895930946,COFFEE OF BRAYAN 🦶,5lb,2268,coffee,https://www.trafficcoffee.com/products/coffee-of-brayan-le-cafe-de-brayan-alvear,2026-11-21
@@ -70888,6 +70936,11 @@ trafficcoffee.com:45966069071938,trafficcoffee.com,8533692088386,VIVE LE VENT!,2
 trafficcoffee.com:45966069104706,trafficcoffee.com,8533692088386,VIVE LE VENT!,5lb,2268,coffee,https://www.trafficcoffee.com/products/vive-le-vent-2k26,2026-11-15
 trafficcoffee.com:46105779175490,trafficcoffee.com,7503284011074,Sublime,5lb,2268,coffee,https://www.trafficcoffee.com/products/sublime,2026-11-21
 trafficcoffee.com:46106411794498,trafficcoffee.com,8281226477634,⋆S⋆ ⋆A⋆ ⋆N⋆ ⋆G⋆ ⋆R⋆ ⋆I⋆ ⋆A⋆,5lb,2268,coffee,https://www.trafficcoffee.com/products/assemblage-sangria,2026-11-21
+trafficcoffee.com:46249412067394,trafficcoffee.com,8627352535106,"""BLOWS RASPBERRY"" 💨",300g,300,coffee,https://www.trafficcoffee.com/products/blows-raspberry-💨,2026-12-05
+trafficcoffee.com:46249412100162,trafficcoffee.com,8627352535106,"""BLOWS RASPBERRY"" 💨",2lb,907.2,coffee,https://www.trafficcoffee.com/products/blows-raspberry-💨,2026-12-05
+trafficcoffee.com:46249412132930,trafficcoffee.com,8627352535106,"""BLOWS RASPBERRY"" 💨",5lb,2268,coffee,https://www.trafficcoffee.com/products/blows-raspberry-💨,2026-12-05
+trafficcoffee.com:46540402524226,trafficcoffee.com,7456167559234,FORBIDDEN FRUIT BOX (3 BAGS!),SINGLE ORIGINS,900,coffee,https://www.trafficcoffee.com/products/forbidden-fruit-co-ferment-blends-box,2026-12-05
+trafficcoffee.com:46575030206530,trafficcoffee.com,7456167559234,FORBIDDEN FRUIT BOX (3 BAGS!),BLENDS,900,coffee,https://www.trafficcoffee.com/products/forbidden-fruit-co-ferment-blends-box,2026-12-05
 transcendcoffee.ca:22337965064240,transcendcoffee.ca,2238930616368,Transcend Enamel Pins,Default,100,equipment,https://transcendcoffee.ca/products/transcend-enamel-pin,2023-11-23
 transcendcoffee.ca:22338233860144,transcendcoffee.ca,2238994382896,Moccamaster #4 Filters,#4,197,equipment,https://transcendcoffee.ca/products/moccamaster-4-filters,2023-11-23
 transcendcoffee.ca:22338247950384,transcendcoffee.ca,2239000543280,Kalita Wave 185 Filters,1 x 100 Kalita,150,equipment,https://transcendcoffee.ca/products/kalita-wave-white-filters-185,2023-11-23
@@ -71705,6 +71758,14 @@ transcendcoffee.ca:46205043736645,transcendcoffee.ca,4177380638768,Sample Bag of
 transcendcoffee.ca:46320373497925,transcendcoffee.ca,8394509254725,Transcend Reserve Release No. 004 Worka Chelchele - Ethiopia,300g,300,coffee,https://transcendcoffee.ca/products/transcend-reserve-release-no-004-worka-chelchele-ethiopia,2026-11-19
 transcendcoffee.ca:46463512608837,transcendcoffee.ca,4177380638768,Sample Bag of Transcend Coffee,Holiday Blend,60,coffee,https://transcendcoffee.ca/products/sample-bag-transcend-coffee,2026-11-18
 transcendcoffee.ca:46502305759301,transcendcoffee.ca,8078157545541,Coffee Tasting Experience with Poul Mark,February 13,,service,https://transcendcoffee.ca/products/coffee-tasting-experience,2026-11-21
+transcendcoffee.ca:46716042969157,transcendcoffee.ca,8483601121349,Santa Rosa Macho - Costa Rica,300g,300,coffee,https://transcendcoffee.ca/products/santa-rosa-macho-costa-rica,2026-12-05
+transcendcoffee.ca:46716043001925,transcendcoffee.ca,8483601121349,Santa Rosa Macho - Costa Rica,900g,900,coffee,https://transcendcoffee.ca/products/santa-rosa-macho-costa-rica,2026-12-05
+transcendcoffee.ca:46716043034693,transcendcoffee.ca,8483601121349,Santa Rosa Macho - Costa Rica,2250g,2250,coffee,https://transcendcoffee.ca/products/santa-rosa-macho-costa-rica,2026-12-05
+transcendcoffee.ca:46716048867397,transcendcoffee.ca,4177380638768,Sample Bag of Transcend Coffee,Santa Rosa Macho - Costa Rica,60,coffee,https://transcendcoffee.ca/products/sample-bag-transcend-coffee,2026-12-05
+transcendcoffee.ca:46716285124677,transcendcoffee.ca,8483698868293,Santa Rosa Macho - Raw Green Coffee - Costa Rica,1 lb,453.6,green_coffee,https://transcendcoffee.ca/products/santa-rosa-macho-raw-green-coffee-costa-rica,2026-12-05
+transcendcoffee.ca:46716285157445,transcendcoffee.ca,8483698868293,Santa Rosa Macho - Raw Green Coffee - Costa Rica,2 lb,907.2,green_coffee,https://transcendcoffee.ca/products/santa-rosa-macho-raw-green-coffee-costa-rica,2026-12-05
+transcendcoffee.ca:46716285190213,transcendcoffee.ca,8483698868293,Santa Rosa Macho - Raw Green Coffee - Costa Rica,5 lb,2268,green_coffee,https://transcendcoffee.ca/products/santa-rosa-macho-raw-green-coffee-costa-rica,2026-12-05
+transcendcoffee.ca:46717139189829,transcendcoffee.ca,8483942629445,Transcend Mug - 11 oz,,311.8,drinkware,https://transcendcoffee.ca/products/transcend-mug,2026-12-05
 ursaecafe.com:47397140332856,ursaecafe.com,8743167557944,Zenith,340g,340,unknown,https://ursaecafe.com/products/zenith,2026-11-20
 ursaecafe.com:47397140365624,ursaecafe.com,8743167557944,Zenith,5 lbs,2268,unknown,https://ursaecafe.com/products/zenith,2026-11-20
 ursaecafe.com:47397146788152,ursaecafe.com,8837416452408,Brazil Samba,340g,340,coffee,https://ursaecafe.com/products/bresil-samba,2026-11-20
@@ -72896,6 +72957,7 @@ virginhillcoffee.com:67649763377425,virginhillcoffee.com,15422386176273,Go Away 
 virginhillcoffee.com:67649780908305,virginhillcoffee.com,15422390698257,Shhh... I'm Overthinking Women's Crew Socks,,,merch,https://virginhillcoffee.com/products/shhh-im-overthinking-women-crew,2026-11-13
 virginhillcoffee.com:67649808007441,virginhillcoffee.com,15422400069905,I'm Someone's Work Buddy W-Crew Socks,,,merch,https://virginhillcoffee.com/products/work-buddy-women-crew,2026-11-13
 virginhillcoffee.com:67649816592657,virginhillcoffee.com,15422404100369,"Quiet Time Socks, We Don't Talk Now W-Crew Socks",,,merch,https://virginhillcoffee.com/products/quiet-time-socks-women-crew,2026-11-13
+virginhillcoffee.com:67649841627409,virginhillcoffee.com,15422415438097,Coffee Money Coin Purse,,,merch,https://virginhillcoffee.com/products/coin-purse-coffee-money,2026-12-05
 virginhillcoffee.com:67650169241873,virginhillcoffee.com,15422531371281,Virgin Hill Blue Coffee Mug Candle,,,merch,https://virginhillcoffee.com/products/virgin-hill-blue-coffee-mug-candle,2026-11-16
 virginhillcoffee.com:67728135553297,virginhillcoffee.com,15445842428177,Stoneware Cup,Pink,,drinkware,https://virginhillcoffee.com/products/stoneware-cup,2026-11-13
 virginhillcoffee.com:67728135586065,virginhillcoffee.com,15445842428177,Stoneware Cup,Shoreline,,drinkware,https://virginhillcoffee.com/products/stoneware-cup,2026-11-13
@@ -72906,6 +72968,8 @@ virginhillcoffee.com:67876734238993,virginhillcoffee.com,15464920940817,Brumate 
 virginhillcoffee.com:67878418252049,virginhillcoffee.com,15465019932945,Brumate Rise 18 oz Leakproof Water Bottle,Lilac Dusk,510.3,merch,https://virginhillcoffee.com/products/brumate-rise-18oz-vh,2026-11-13
 virginhillcoffee.com:67878418284817,virginhillcoffee.com,15465019932945,Brumate Rise 18 oz Leakproof Water Bottle,Glacier,510.3,merch,https://virginhillcoffee.com/products/brumate-rise-18oz-vh,2026-11-13
 virginhillcoffee.com:67887292842257,virginhillcoffee.com,15467002986769,Matcha Barista - 100g bag,,100,merch,https://virginhillcoffee.com/products/matcha-barista-sac-de-100g,2026-11-13
+virginhillcoffee.com:67887329509649,virginhillcoffee.com,15467012292881,Coloured Ribbed Glass Mug - 250ml,Turquoise,,merch,https://virginhillcoffee.com/products/tasse-en-verre-aqua-250ml,2026-12-05
+virginhillcoffee.com:67887329542417,virginhillcoffee.com,15467012292881,Coloured Ribbed Glass Mug - 250ml,Jade,,merch,https://virginhillcoffee.com/products/tasse-en-verre-aqua-250ml,2026-12-05
 virginhillcoffee.com:67920086270225,virginhillcoffee.com,15471971336465,Botanica - Reusable Candle - 5.5 oz - Mimi & August,,155.9,merch,https://virginhillcoffee.com/products/botanica-reusable-candle-5-5-oz-mimi-august,2026-11-13
 virginhillcoffee.com:67931836743953,virginhillcoffee.com,15473553506577,StickersVirgin Hill Coffee Stickers,Iced Coffee,,merch,https://virginhillcoffee.com/products/stickers-northwest,2026-11-13
 virginhillcoffee.com:67931836776721,virginhillcoffee.com,15473553506577,StickersVirgin Hill Coffee Stickers,To go Cup VH,,merch,https://virginhillcoffee.com/products/stickers-northwest,2026-11-13
@@ -75060,3 +75124,4 @@ zabcafe.com:68565593719093,zabcafe.com,15565941932341,T-SHIRT MANCHES LONGUES - 
 zabcafe.com:68565593751861,zabcafe.com,15565941932341,T-SHIRT MANCHES LONGUES - FLEURS BARBELÉES,L,200,merch,https://zabcafe.com/products/t-shirt-manches-longues-fleurs-barbelees,2026-12-04
 zabcafe.com:68565593784629,zabcafe.com,15565941932341,T-SHIRT MANCHES LONGUES - FLEURS BARBELÉES,XL,200,merch,https://zabcafe.com/products/t-shirt-manches-longues-fleurs-barbelees,2026-12-04
 zabcafe.com:68565593817397,zabcafe.com,15565941932341,T-SHIRT MANCHES LONGUES - FLEURS BARBELÉES,XXL,200,merch,https://zabcafe.com/products/t-shirt-manches-longues-fleurs-barbelees,2026-12-04
+zabcafe.com:68571752628533,zabcafe.com,15568347431221,PROYECTO BERRUECOS - CAFÉ INSTANTANÉ,,200,instant,https://zabcafe.com/products/proyecto-berruecos-cafe-instantane,2026-12-05
