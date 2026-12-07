@@ -94,3 +94,5 @@ https://www.gravitycoffeeroasters.com  # Gravity Coffee Roasters, Calgary, Alber
 https://shop.devillecoffee.ca  # Deville Coffee, Calgary: Squarespace site, Shopify shop on this subdomain (manual add 2026-11-24)
 https://nordik.ca  # Nordik Café, Blainville, Quebec, CA (manual add 2026-11-24; roasts its own, also sold via The Roasters Pack)
 https://paquebot.ca  # Paquebot Café, montreal, Quebec, CA (canvass 2026-11-30)
+https://unveilcoffee.ca  # Unveil Coffee Roasters, Vancouver, British Columbia, CA (canvass 2026-12-07)
+https://roasti.ca  # Roasti Coffee  Co., Sherwood Park, Alberta, CA (canvass 2026-12-07)
