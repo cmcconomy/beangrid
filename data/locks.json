@@ -144,7 +144,7 @@
   ]
  },
  "https://cafebarista.ca/products/anne-marie-withenshaw-melange-confetti": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "500g",
@@ -154,7 +154,7 @@
   ]
  },
  "https://cafebarista.ca/products/cafe-espresso-autentico": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -193,7 +193,7 @@
   ]
  },
  "https://cafebarista.ca/products/cafe-espresso-cremone": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -236,7 +236,7 @@
   ]
  },
  "https://cafebarista.ca/products/cafe-espresso-mezzo-decaf": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "500g",
@@ -344,7 +344,7 @@
   ]
  },
  "https://cafebarista.ca/products/maboite-degustation-espresso": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "Grain",
@@ -1289,7 +1289,7 @@
   "visible_options": null
  },
  "https://justuscoffee.com/products/co-operators-roast": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
@@ -1630,19 +1630,21 @@
   "visible_options": null
  },
  "https://lheureuxinc.com/products/cafe-arabica-bresil-java-moka-noir-1-lb": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "members_only": false,
-  "visible_options": null
+  "visible_options": [
+   "1 lb"
+  ]
  },
  "https://lheureuxinc.com/products/cafe-cubain-noir-grain-1-lb": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1 lb"
   ]
  },
  "https://lheureuxinc.com/products/cafe-gilles-classico-en-grains": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1 lbs",
@@ -1650,7 +1652,7 @@
   ]
  },
  "https://lheureuxinc.com/products/cafe-gilles-forza-en-grains": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1 lbs",
@@ -1720,7 +1722,7 @@
   ]
  },
  "https://lheureuxinc.com/products/faro-espresso-forte": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": null
  },
@@ -2427,7 +2429,7 @@
   ]
  },
  "https://www.brulerieduquai.com/products/legendary-geisha": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "200g"
@@ -2459,17 +2461,17 @@
   ]
  },
  "https://www.brulerieduquai.com/products/ouganda-kigezi-valley-anaerobie-naturel-reserve-privee": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/ouganda-kigezi-valley-naturel-reserve-privee": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/pino-de-oro": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "200g"
@@ -2485,7 +2487,7 @@
   ]
  },
  "https://www.brulerieduquai.com/products/tanzanie-gesha-neel-kavita-vohora-reserve-privee": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
@@ -2499,22 +2501,22 @@
   ]
  },
  "https://www.brulerieduquai.com/products/yemen-nasir-allahaba-reserve-privee": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/yemen-sharqi-haraz-anaerobie-naturel-reserve-privee": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/yemen-sharqi-haraz-lave-reserve-privee": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/yemenia-allahaba": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "200g"
@@ -2663,7 +2665,7 @@
   ]
  },
  "https://www.nemesis.coffee/products/culture": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -2671,7 +2673,7 @@
   ]
  },
  "https://www.nemesis.coffee/products/decaf-burundi-kalico": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -2679,7 +2681,7 @@
   ]
  },
  "https://www.nemesis.coffee/products/decaf-guatemala-familia-doando": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -2732,7 +2734,7 @@
   ]
  },
  "https://www.nemesis.coffee/products/the-juice": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -2740,7 +2742,7 @@
   ]
  },
  "https://www.nemesis.coffee/products/the-o-g": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -3483,7 +3485,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/assemblage-sangria": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3513,37 +3515,37 @@
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/cafe-bravo": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/cafe-tompol": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/canard-chasse": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/canard-morgan": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/canard-vieux": {
-  "checked": "2026-11-19",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/chez-popo": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/coffee-of-brayan-le-cafe-de-brayan-alvear": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3552,7 +3554,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/crew-collective-imperium": {
-  "checked": "2026-11-20",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
@@ -3576,17 +3578,17 @@
   ]
  },
  "https://www.trafficcoffee.com/products/drip-house-espresso": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/drip-house-filter": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/duromina": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3595,12 +3597,12 @@
   ]
  },
  "https://www.trafficcoffee.com/products/ferlucci-decaf": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/fikadu": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3614,7 +3616,7 @@
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/forin-house-blend": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-09",
   "members_only": true,
   "visible_options": null
  },
