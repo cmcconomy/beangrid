@@ -728,8 +728,8 @@ key,site,product_id,title,variant_title,grams,category,url,first_seen
 49thcoffee.com:43805450960959,49thcoffee.com,8330631675967,Breville the Pro Control Jug™,Brushed Stainless Steel,350,equipment,https://49thcoffee.com/products/breville-the-pro-control-jug,2026-09-10
 49thcoffee.com:43805717823551,49thcoffee.com,8330722508863,El Salvador Cerro Las Ranas Espresso,10.6oz,300.5,coffee,https://49thcoffee.com/products/el-salvador-cerro-las-ranas-espresso,2026-09-01
 49thcoffee.com:43805717856319,49thcoffee.com,8330722508863,El Salvador Cerro Las Ranas Espresso,5lb (SAVE 5%),2268,coffee,https://49thcoffee.com/products/el-salvador-cerro-las-ranas-espresso,2026-09-01
-49thcoffee.com:43815221035071,49thcoffee.com,8334537621567,Golden Hour - Ethiopian Kaffa Bitta Espresso,10.6oz,300.5,coffee,https://49thcoffee.com/products/golden-hour-ethiopian-kaffa-bitta-espresso,2026-09-08
-49thcoffee.com:43815221067839,49thcoffee.com,8334537621567,Golden Hour - Ethiopian Kaffa Bitta Espresso,5lb (SAVE 5%),2268,coffee,https://49thcoffee.com/products/golden-hour-ethiopian-kaffa-bitta-espresso,2026-09-08
+49thcoffee.com:43815221035071,49thcoffee.com,8334537621567,Golden Hour - Ethiopia Kaffa Bitta Espresso,10.6oz,300.5,coffee,https://49thcoffee.com/products/golden-hour-ethiopian-kaffa-bitta-espresso,2026-09-08
+49thcoffee.com:43815221067839,49thcoffee.com,8334537621567,Golden Hour - Ethiopia Kaffa Bitta Espresso,5lb (SAVE 5%),2268,coffee,https://49thcoffee.com/products/golden-hour-ethiopian-kaffa-bitta-espresso,2026-09-08
 49thcoffee.com:43817958441023,49thcoffee.com,8335798632511,Kenya Nyeri Ndiaini Filter Roast,6oz,170.1,coffee,https://49thcoffee.com/products/kenya-nyeri-ndiaini-filter-roast-coffee,2026-09-15
 49thcoffee.com:43818012770367,49thcoffee.com,8335812034623,Golden Hour Espresso Bundle,,641,bundle,https://49thcoffee.com/products/golden-hour-espresso-bundle-2026,2026-09-08
 49thcoffee.com:43818025058367,49thcoffee.com,8335814524991,Golden Hour Filter Bundle,,641,bundle,https://49thcoffee.com/products/golden-hour-filter-bundle-2026,2026-09-08
@@ -31412,6 +31412,96 @@ darkcitycoffee.com:69119459721443,darkcitycoffee.com,15558077710563,Bolivia Cara
 darkcitycoffee.com:69119459754211,darkcitycoffee.com,15558077710563,Bolivia Caranavi O FT SG,Turkish / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/bolivia-caranavi-organic-fair-trade-shade-grown-copy-1,2026-12-09
 darkcitycoffee.com:69119459786979,darkcitycoffee.com,15558077710563,Bolivia Caranavi O FT SG,Turkish / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/bolivia-caranavi-organic-fair-trade-shade-grown-copy-1,2026-12-09
 darkcitycoffee.com:69119459819747,darkcitycoffee.com,15558077710563,Bolivia Caranavi O FT SG,Turkish / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/bolivia-caranavi-organic-fair-trade-shade-grown-copy-1,2026-12-09
+darkcitycoffee.com:69181717020899,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Light / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717053667,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Light / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717086435,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Medium / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717119203,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Medium / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717151971,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Dark / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717184739,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Dark / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717217507,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Recommended Roast / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717250275,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717283043,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717315811,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Whole Beans / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717348579,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Light / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717381347,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Light / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717414115,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Medium / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717446883,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Medium / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717479651,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Dark / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717512419,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Dark / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717545187,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Recommended Roast / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717577955,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717610723,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717643491,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Cone Drip / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717676259,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Light / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717709027,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Light / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717741795,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Medium / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717774563,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Medium / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717807331,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Dark / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717840099,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Dark / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717872867,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Recommended Roast / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717905635,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717938403,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181717971171,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Flat Basket Drip / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718003939,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Light / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718036707,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Light / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718069475,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Medium / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718102243,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Medium / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718135011,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Dark / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718167779,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Dark / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718200547,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Recommended Roast / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718233315,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718266083,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718298851,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Manual Drip / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718331619,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Light / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718364387,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Light / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718397155,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Medium / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718429923,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Medium / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718462691,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Dark / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718495459,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Dark / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718528227,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Recommended Roast / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718560995,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718593763,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718626531,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Stovetop Espresso / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718659299,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Light / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718692067,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Light / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718724835,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Medium / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718757603,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Medium / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718790371,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Dark / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718823139,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Dark / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718855907,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Recommended Roast / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718888675,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718921443,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718954211,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Pump Espresso / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181718986979,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Light / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719019747,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Light / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719052515,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Medium / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719085283,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Medium / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719118051,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Dark / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719150819,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Dark / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719183587,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Recommended Roast / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719216355,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719249123,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719281891,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,French Press / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719314659,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Light / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719347427,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Light / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719380195,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Medium / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719412963,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Medium / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719445731,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Dark / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719478499,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Dark / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719511267,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Recommended Roast / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719544035,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719576803,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719609571,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Percolator / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719642339,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Light / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719675107,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Light / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719707875,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Medium / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719740643,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Medium / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719773411,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Dark / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719806179,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Dark / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719838947,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Recommended Roast / 0.5 Lb,226.8,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719871715,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Recommended Roast / 1 Lb,453.6,coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719904483,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Green Beans / 0.5 Lb,226.8,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
+darkcitycoffee.com:69181719937251,darkcitycoffee.com,15570992234723,Brazil Mogiana Natural,Turkish / Green Beans / 1 Lb,453.6,green_coffee,https://darkcitycoffee.com/products/brazil-mogiana-natural-copy-1,2026-12-10
 detourcoffee.com:17150273413,detourcoffee.com,5457250245,Cascara - Coffee Cherry Tea,50g,50,tea,https://detourcoffee.com/products/cascara-cherry-tea,2023-11-23
 detourcoffee.com:17187795525,detourcoffee.com,5467412293,Hario Bamboo Stirrer,,,equipment,https://detourcoffee.com/products/hario-bamboo-stirrer,2023-11-23
 detourcoffee.com:17187795653,detourcoffee.com,5467412421,Pallo Steamy Wanda - Red,,,equipment,https://detourcoffee.com/products/pallo-steamy-wanda-red,2023-11-23
@@ -32438,6 +32528,10 @@ detourcoffee.com:63058703384946,detourcoffee.com,15361008042354,Ethiopia Ela Tel
 detourcoffee.com:63058703417714,detourcoffee.com,15361008042354,Ethiopia Ela Telicha,300g / Medium Filter Grind,300,coffee,https://detourcoffee.com/products/ethiopia-ela-telicha,2026-11-25
 detourcoffee.com:63058703450482,detourcoffee.com,15361008042354,Ethiopia Ela Telicha,1Kg / Whole Bean,1000,coffee,https://detourcoffee.com/products/ethiopia-ela-telicha,2026-11-25
 detourcoffee.com:63058703483250,detourcoffee.com,15361008042354,Ethiopia Ela Telicha,2.27Kg / Whole Bean,2270,coffee,https://detourcoffee.com/products/ethiopia-ela-telicha,2026-11-25
+detourcoffee.com:63280139043186,detourcoffee.com,15402408575346,Uganda Ladies Lot Espresso,300g / Whole Bean,300,coffee,https://detourcoffee.com/products/uganda-ladies-lot-espresso-2026,2026-12-10
+detourcoffee.com:63280139075954,detourcoffee.com,15402408575346,Uganda Ladies Lot Espresso,300g / Medium Filter Grind,300,coffee,https://detourcoffee.com/products/uganda-ladies-lot-espresso-2026,2026-12-10
+detourcoffee.com:63280139108722,detourcoffee.com,15402408575346,Uganda Ladies Lot Espresso,1Kg / Whole Bean,1000,coffee,https://detourcoffee.com/products/uganda-ladies-lot-espresso-2026,2026-12-10
+detourcoffee.com:63280139141490,detourcoffee.com,15402408575346,Uganda Ladies Lot Espresso,2.27Kg / Whole Bean,2270,coffee,https://detourcoffee.com/products/uganda-ladies-lot-espresso-2026,2026-12-10
 detourcoffee.com:7076889460780,detourcoffee.com,5457250245,Cascara - Coffee Cherry Tea,300g,300,tea,https://detourcoffee.com/products/cascara-cherry-tea,2023-11-23
 detourcoffee.com:8818496471084,detourcoffee.com,818966134828,Third Wave Water 1 Gallon Classic Profile (Pack of 12),,,equipment,https://detourcoffee.com/products/third-wave-water-1-gallon-classic-profile,2023-11-23
 discoverycoffee.com:12203960516,discoverycoffee.com,3921952708,AeroPress,,400,equipment,https://discoverycoffee.com/products/aeropress,2023-11-23
@@ -33382,6 +33476,18 @@ discoverycoffee.com:68718694826272,discoverycoffee.com,15671244718368,Celebratio
 discoverycoffee.com:68718694859040,discoverycoffee.com,15671244718368,Celebration Blend,5lb / Pour-Over,2268,coffee,https://discoverycoffee.com/products/celebrationblend,2026-12-02
 discoverycoffee.com:68718694891808,discoverycoffee.com,15671244718368,Celebration Blend,5lb / Filter/Drip,2268,coffee,https://discoverycoffee.com/products/celebrationblend,2026-12-02
 discoverycoffee.com:68718694924576,discoverycoffee.com,15671244718368,Celebration Blend,5lb / French Press,2268,coffee,https://discoverycoffee.com/products/celebrationblend,2026-12-02
+discoverycoffee.com:68832395460896,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,300g / Whole Bean,300,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395493664,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,300g / Espresso,300,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395526432,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,300g / Aeropress,300,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395559200,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,300g / Pour-Over,300,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395591968,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,300g / Filter/Drip,300,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395624736,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,300g / French Press,300,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395657504,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,5lb / Whole Bean,2268,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395690272,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,5lb / Espresso,2268,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395723040,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,5lb / Aeropress,2268,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395755808,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,5lb / Pour-Over,2268,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395788576,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,5lb / Filter/Drip,2268,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
+discoverycoffee.com:68832395821344,discoverycoffee.com,15699935363360,Ethiopia Dobenawicho,5lb / French Press,2268,coffee,https://discoverycoffee.com/products/ethiopia-dobenawicho,2026-12-10
 discoverycoffee.com:7377351311407,discoverycoffee.com,3922013188,Discovery Coffee Cafes In-Store Gift Cards,$30 / Discovery Street,,gift_card,https://discoverycoffee.com/products/in-store-giftcards,2023-11-23
 discoverycoffee.com:7377357045807,discoverycoffee.com,3922013188,Discovery Coffee Cafes In-Store Gift Cards,$40 / Discovery Street,,gift_card,https://discoverycoffee.com/products/in-store-giftcards,2023-11-23
 discoverycoffee.com:7377513054255,discoverycoffee.com,3922013188,Discovery Coffee Cafes In-Store Gift Cards,$10 / Discovery Street,,gift_card,https://discoverycoffee.com/products/in-store-giftcards,2023-11-23
@@ -36190,6 +36296,7 @@ epochchemistry.ca:46134312108255,epochchemistry.ca,8739339370719,My Barista ABCs
 epochchemistry.ca:46350146765023,epochchemistry.ca,5922994585761,Kinto Travel Mug 500ml,Ash Green,250,equipment,https://epochchemistry.ca/products/kinto-travel-mug-350ml-black,2026-11-13
 epochchemistry.ca:46379486740703,epochchemistry.ca,8823288889567,Double Chocolate Protein Cookie: Made with Local,,68,syrup_food,https://epochchemistry.ca/products/double-chocolate-protein-cookie-made-with-local,2026-11-13
 epochchemistry.ca:46379490705631,epochchemistry.ca,8823290003679,Peanut Butter Sea Salt Protein Cookie: Made with Local,,68,syrup_food,https://epochchemistry.ca/products/peanut-butter-sea-salt-protein-cookie-made-with-local,2026-11-13
+epochchemistry.ca:46379501158623,epochchemistry.ca,8823293739231,Peanut Butter Brownie Real Food Bar: Made with Local,,,unknown,https://epochchemistry.ca/products/peanut-butter-brownie-real-food-bar-made-with-local,2026-12-10
 epochchemistry.ca:46426130219231,epochchemistry.ca,8839806386399,FELLOW Aiden Precision Coffee Maker,,4400,equipment,https://epochchemistry.ca/products/fellow-aiden-precision-coffee-maker,2026-11-13
 epochchemistry.ca:46460020719839,epochchemistry.ca,8851585892575,KEEPCUP (12oz/340ml) - Various Colourways,Milk,,equipment,https://epochchemistry.ca/products/keepcup-12oz-340ml-milk-colorway,2026-11-13
 epochchemistry.ca:46460020752607,epochchemistry.ca,8851585892575,KEEPCUP (12oz/340ml) - Various Colourways,Black,,equipment,https://epochchemistry.ca/products/keepcup-12oz-340ml-milk-colorway,2026-11-13
@@ -39988,6 +40095,7 @@ fernwoodcoffee.com:46443761729715,fernwoodcoffee.com,8783835660467,Kenya Uteuzi 
 fernwoodcoffee.com:46443761762483,fernwoodcoffee.com,8783835660467,Kenya Uteuzi Jimbo Embu,Drip / 5LB,2268,coffee,https://fernwoodcoffee.com/products/kenya-uteuzi-jimbo-embu,2026-11-15
 fernwoodcoffee.com:46466703065267,fernwoodcoffee.com,8788293746867,Season's Greetings Blend Tube,,100,coffee,https://fernwoodcoffee.com/products/seasons-greetings-blend-tube,2026-11-15
 fernwoodcoffee.com:46466703261875,fernwoodcoffee.com,8788293845171,Many Thanks Blend Tube,,100,coffee,https://fernwoodcoffee.com/products/many-thanks-blend-tube,2026-11-15
+fernwoodcoffee.com:46466703294643,fernwoodcoffee.com,8788293877939,1976 Espresso Tube,,100,coffee,https://fernwoodcoffee.com/products/1976-espresso-tube,2026-12-10
 firebeancoffee.ca:44159294538022,firebeancoffee.ca,8069840994598,BLAZE - Balanced Medium,4lb Pouch (1.81kg) / Whole Bean,1814.4,coffee,https://firebeancoffee.ca/products/bushfire,2026-11-13
 firebeancoffee.ca:44159294603558,firebeancoffee.ca,8069840994598,BLAZE - Balanced Medium,4lb Pouch (1.81kg) / Ground (Auto Drip),1814.4,coffee,https://firebeancoffee.ca/products/bushfire,2026-11-13
 firebeancoffee.ca:44159317639462,firebeancoffee.ca,8069840994598,BLAZE - Balanced Medium,12oz (340g) / Whole Bean,340.2,coffee,https://firebeancoffee.ca/products/bushfire,2026-11-13
@@ -55876,8 +55984,8 @@ quietlycoffee.com:30087511703623,quietlycoffee.com,3571388022855,KETTLE LOGO,Med
 quietlycoffee.com:30087511736391,quietlycoffee.com,3571388022855,KETTLE LOGO,Large,300,equipment,https://www.quietlycoffee.com/products/kettle-logo,2023-11-28
 quietlycoffee.com:30087511769159,quietlycoffee.com,3571388022855,KETTLE LOGO,X-Large,300,equipment,https://www.quietlycoffee.com/products/kettle-logo,2023-11-28
 quietlycoffee.com:30087511801927,quietlycoffee.com,3571388022855,KETTLE LOGO,2X-Large,300,equipment,https://www.quietlycoffee.com/products/kettle-logo,2023-11-28
-quietlycoffee.com:31882802036874,quietlycoffee.com,4492332990602,MAGNOLIA (ETA DEC 9),300 Grams,300,coffee,https://www.quietlycoffee.com/products/magnolia,2023-11-28
-quietlycoffee.com:31882802069642,quietlycoffee.com,4492332990602,MAGNOLIA (ETA DEC 9),5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/magnolia,2023-11-28
+quietlycoffee.com:31882802036874,quietlycoffee.com,4492332990602,MAGNOLIA,300 Grams,300,coffee,https://www.quietlycoffee.com/products/magnolia,2023-11-28
+quietlycoffee.com:31882802069642,quietlycoffee.com,4492332990602,MAGNOLIA,5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/magnolia,2023-11-28
 quietlycoffee.com:32222909759626,quietlycoffee.com,4559936880778,SHADY LANE,300 Grams,300,coffee,https://www.quietlycoffee.com/products/shady-lane,2023-11-28
 quietlycoffee.com:32222909825162,quietlycoffee.com,4559936880778,SHADY LANE,5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/shady-lane,2023-11-28
 quietlycoffee.com:32640271581322,quietlycoffee.com,4642707964042,ALLIE & LENNIE,300 Grams,300,coffee,https://www.quietlycoffee.com/products/allie-lennie,2023-11-28
@@ -55885,8 +55993,8 @@ quietlycoffee.com:32640271614090,quietlycoffee.com,4642707964042,ALLIE & LENNIE,
 quietlycoffee.com:36373862088871,quietlycoffee.com,5774990803111,OWLS FIELD HAT,,100,merch,https://www.quietlycoffee.com/products/owls-field-hat,2026-11-17
 quietlycoffee.com:37344323502247,quietlycoffee.com,6046764630183,HONDURAS • KATIA DUKE,5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/honduras-katia-duke-natural,2023-11-28
 quietlycoffee.com:37344323535015,quietlycoffee.com,6046764630183,HONDURAS • KATIA DUKE,340 Grams,340,coffee,https://www.quietlycoffee.com/products/honduras-katia-duke-natural,2023-11-28
-quietlycoffee.com:37668109058215,quietlycoffee.com,6146789015719,DECAFFEINATED,300 Grams,300,coffee,https://www.quietlycoffee.com/products/decaffeinated,2023-11-28
-quietlycoffee.com:37668109090983,quietlycoffee.com,6146789015719,DECAFFEINATED,5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/decaffeinated,2023-11-28
+quietlycoffee.com:37668109058215,quietlycoffee.com,6146789015719,DECAFFEINATED (ETA JAN),300 Grams,300,coffee,https://www.quietlycoffee.com/products/decaffeinated,2023-11-28
+quietlycoffee.com:37668109090983,quietlycoffee.com,6146789015719,DECAFFEINATED (ETA JAN),5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/decaffeinated,2023-11-28
 quietlycoffee.com:39355827028135,quietlycoffee.com,6559436996775,KETTLE SWEATSHIRT,Small,1000,equipment,https://www.quietlycoffee.com/products/kettle-sweatshirt,2023-11-28
 quietlycoffee.com:39355827060903,quietlycoffee.com,6559436996775,KETTLE SWEATSHIRT,Medium,1000,equipment,https://www.quietlycoffee.com/products/kettle-sweatshirt,2023-11-28
 quietlycoffee.com:39355827093671,quietlycoffee.com,6559436996775,KETTLE SWEATSHIRT,Large,1000,equipment,https://www.quietlycoffee.com/products/kettle-sweatshirt,2023-11-28
@@ -55977,8 +56085,8 @@ quietlycoffee.com:43025566761127,quietlycoffee.com,7549225238695,GUATEMALA • P
 quietlycoffee.com:43025566793895,quietlycoffee.com,7549225238695,GUATEMALA • PABLO BAMACA,5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/guatemala-nicolas-ramirez,2023-11-28
 quietlycoffee.com:43239260815527,quietlycoffee.com,7624642003111,WEST JAVA • WILDAN MUSTOFA,340 Grams,340,coffee,https://www.quietlycoffee.com/products/west-java-wildan-mustofa,2023-11-28
 quietlycoffee.com:43239260848295,quietlycoffee.com,7624642003111,WEST JAVA • WILDAN MUSTOFA,5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/west-java-wildan-mustofa,2023-11-28
-quietlycoffee.com:43401623404711,quietlycoffee.com,6858968694951,LAST SPLASH (ETA DEC 9),300 Grams,300,coffee,https://www.quietlycoffee.com/products/last-splash,2024-01-04
-quietlycoffee.com:43401623437479,quietlycoffee.com,6858968694951,LAST SPLASH (ETA DEC 9),5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/last-splash,2024-01-04
+quietlycoffee.com:43401623404711,quietlycoffee.com,6858968694951,LAST SPLASH,300 Grams,300,coffee,https://www.quietlycoffee.com/products/last-splash,2024-01-04
+quietlycoffee.com:43401623437479,quietlycoffee.com,6858968694951,LAST SPLASH,5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/last-splash,2024-01-04
 quietlycoffee.com:43495346110631,quietlycoffee.com,7710013358247,HONDURAS • KATIA DUKE • RED HONEY,340 Grams,340,coffee,https://www.quietlycoffee.com/products/honduras-katia-duke,2023-11-28
 quietlycoffee.com:43495346143399,quietlycoffee.com,7710013358247,HONDURAS • KATIA DUKE • RED HONEY,5 Pounds,2268,coffee,https://www.quietlycoffee.com/products/honduras-katia-duke,2023-11-28
 quietlycoffee.com:43550924538023,quietlycoffee.com,4653943849098,TEST BATCH,5 Pounds / Always • Changing,2268,coffee,https://www.quietlycoffee.com/products/test-batch,2023-11-28
@@ -63184,6 +63292,8 @@ roguewavecoffee.ca:67590744801651,roguewavecoffee.ca,8914113167654,Cafec -  Deep
 roguewavecoffee.ca:67590814826867,roguewavecoffee.ca,9309489299750,Cafec - Flower Dripper - Tritan,1 Cup / 10th Anniversary CAFEC Orange (Limited Edition),250,equipment,https://www.roguewavecoffee.ca/products/cafec-flower-dripper-tritan,2026-11-28
 roguewavecoffee.ca:67590814859635,roguewavecoffee.ca,9309489299750,Cafec - Flower Dripper - Tritan,2-4 Cup / 10th Anniversary CAFEC Orange (Limited Edition),340,equipment,https://www.roguewavecoffee.ca/products/cafec-flower-dripper-tritan,2026-11-28
 roguewavecoffee.ca:67708989079923,roguewavecoffee.ca,15729922998643,Barista Tears - Mineral Matrix - Pump Bottle (50 mL),,113,instant,https://www.roguewavecoffee.ca/products/barista-tears-mineral-matrix-pump-bottle-50-ml,2026-12-03
+roguewavecoffee.ca:67720916435315,roguewavecoffee.ca,15732708934003,HIFLUX - PURITY Filters - Flat Bottom Wave,155 / Pack of 80,100,equipment,https://www.roguewavecoffee.ca/products/hiflux-purity-filters-flat-bottom-wave,2026-12-10
+roguewavecoffee.ca:67720916468083,roguewavecoffee.ca,15732708934003,HIFLUX - PURITY Filters - Flat Bottom Wave,185 / Pack of 80,150,equipment,https://www.roguewavecoffee.ca/products/hiflux-purity-filters-flat-bottom-wave,2026-12-10
 roguewavecoffee.ca:67742870503795,roguewavecoffee.ca,15702923673971,OREA - Z1 MK2 Brewer,Clear,150,equipment,https://www.roguewavecoffee.ca/products/orea-z1-mk2-brewer,2026-12-09
 roguewavecoffee.ca:67742870536563,roguewavecoffee.ca,15702923673971,OREA - Z1 MK2 Brewer,Shadow Black x SIBARIST,150,equipment,https://www.roguewavecoffee.ca/products/orea-z1-mk2-brewer,2026-12-09
 roguewavecoffee.ca:67742870569331,roguewavecoffee.ca,15702923673971,OREA - Z1 MK2 Brewer,Sky Blue,150,equipment,https://www.roguewavecoffee.ca/products/orea-z1-mk2-brewer,2026-12-09
@@ -70084,9 +70194,9 @@ subtext.coffee:54905667616981,subtext.coffee,9595469529301,"Alirio Ortega, Colom
 subtext.coffee:54965474558165,subtext.coffee,9611630313685,"Ethiopia Karamo Adara Espresso, Washed Walega (August 28,2026)",250g,250,coffee,https://www.subtext.coffee/products/ethiopia-karamo-adara-espresso-washed-walega-august-28-2026,2026-09-18
 subtext.coffee:54965474590933,subtext.coffee,9611630313685,"Ethiopia Karamo Adara Espresso, Washed Walega (August 28,2026)",1kg,1000,coffee,https://www.subtext.coffee/products/ethiopia-karamo-adara-espresso-washed-walega-august-28-2026,2026-09-18
 subtext.coffee:54965474623701,subtext.coffee,9611630313685,"Ethiopia Karamo Adara Espresso, Washed Walega (August 28,2026)",500g,500,coffee,https://www.subtext.coffee/products/ethiopia-karamo-adara-espresso-washed-walega-august-28-2026,2026-09-18
-subtext.coffee:54973682811093,subtext.coffee,9613176668373,"Alirio Ortega, Colombia Washed Sidra (Oct. 21st, 2026)",250g,250,coffee,https://www.subtext.coffee/products/colombia-alirio-ortega-washed-sidra-oct-21-2026,2026-09-21
-subtext.coffee:54973682843861,subtext.coffee,9613176668373,"Alirio Ortega, Colombia Washed Sidra (Oct. 21st, 2026)",1kg,1000,coffee,https://www.subtext.coffee/products/colombia-alirio-ortega-washed-sidra-oct-21-2026,2026-09-21
-subtext.coffee:54973682876629,subtext.coffee,9613176668373,"Alirio Ortega, Colombia Washed Sidra (Oct. 21st, 2026)",500g,500,coffee,https://www.subtext.coffee/products/colombia-alirio-ortega-washed-sidra-oct-21-2026,2026-09-21
+subtext.coffee:54973682811093,subtext.coffee,9613176668373,"Alirio Ortega, Colombia Washed Sidra (Nov. 16th, 2026)",250g,250,coffee,https://www.subtext.coffee/products/colombia-alirio-ortega-washed-sidra-oct-21-2026,2026-09-21
+subtext.coffee:54973682843861,subtext.coffee,9613176668373,"Alirio Ortega, Colombia Washed Sidra (Nov. 16th, 2026)",1kg,1000,coffee,https://www.subtext.coffee/products/colombia-alirio-ortega-washed-sidra-oct-21-2026,2026-09-21
+subtext.coffee:54973682876629,subtext.coffee,9613176668373,"Alirio Ortega, Colombia Washed Sidra (Nov. 16th, 2026)",500g,500,coffee,https://www.subtext.coffee/products/colombia-alirio-ortega-washed-sidra-oct-21-2026,2026-09-21
 subtext.coffee:67591479099605,subtext.coffee,15397642698965,"Mavila Peralta, Peru Washed Catuai",250g,250,coffee,https://www.subtext.coffee/products/mavila-peralta-peru-washed-catuai,2026-10-20
 subtext.coffee:67591479132373,subtext.coffee,15397642698965,"Mavila Peralta, Peru Washed Catuai",1kg,1000,coffee,https://www.subtext.coffee/products/mavila-peralta-peru-washed-catuai,2026-10-20
 subtext.coffee:67591479165141,subtext.coffee,15397642698965,"Mavila Peralta, Peru Washed Catuai",500g,500,coffee,https://www.subtext.coffee/products/mavila-peralta-peru-washed-catuai,2026-10-20
@@ -70169,6 +70279,12 @@ subtext.coffee:68726561898709,subtext.coffee,15617198063829,"Javier Cantillo, Co
 subtext.coffee:68765404823765,subtext.coffee,15625782329557,"José Abel Girón, Honduras Washed Pacamara",250g,250,coffee,https://www.subtext.coffee/products/jose-abel-giron-honduras-washed-pacamara,2026-12-04
 subtext.coffee:68765404856533,subtext.coffee,15625782329557,"José Abel Girón, Honduras Washed Pacamara",500g,500,coffee,https://www.subtext.coffee/products/jose-abel-giron-honduras-washed-pacamara,2026-12-04
 subtext.coffee:68765404889301,subtext.coffee,15625782329557,"José Abel Girón, Honduras Washed Pacamara",1kg,1000,coffee,https://www.subtext.coffee/products/jose-abel-giron-honduras-washed-pacamara,2026-12-04
+subtext.coffee:68854149644501,subtext.coffee,15645092643029,"Alirio Ortega, Colombia Washed Sidra 2nd Harvest",250g,250,coffee,https://www.subtext.coffee/products/alirio-ortega-colombia-washed-sidra-2nd-harvest,2026-12-10
+subtext.coffee:68854149677269,subtext.coffee,15645092643029,"Alirio Ortega, Colombia Washed Sidra 2nd Harvest",500g,500,coffee,https://www.subtext.coffee/products/alirio-ortega-colombia-washed-sidra-2nd-harvest,2026-12-10
+subtext.coffee:68854149710037,subtext.coffee,15645092643029,"Alirio Ortega, Colombia Washed Sidra 2nd Harvest",1kg,1000,coffee,https://www.subtext.coffee/products/alirio-ortega-colombia-washed-sidra-2nd-harvest,2026-12-10
+subtext.coffee:68854388490453,subtext.coffee,15645219487957,"Alirio Ortega, Colombia Washed Caturron 2nd Harvest",250g,250,coffee,https://www.subtext.coffee/products/alirio-ortega-colombia-washed-caturron-2nd-harvest,2026-12-10
+subtext.coffee:68854388523221,subtext.coffee,15645219487957,"Alirio Ortega, Colombia Washed Caturron 2nd Harvest",500g,500,coffee,https://www.subtext.coffee/products/alirio-ortega-colombia-washed-caturron-2nd-harvest,2026-12-10
+subtext.coffee:68854388555989,subtext.coffee,15645219487957,"Alirio Ortega, Colombia Washed Caturron 2nd Harvest",1kg,1000,coffee,https://www.subtext.coffee/products/alirio-ortega-colombia-washed-caturron-2nd-harvest,2026-12-10
 subtext.coffee:69020789014741,subtext.coffee,15692957024469,Herb & Parmesan Knots,,,unknown,https://www.subtext.coffee/products/herb-parmesan-knots,2026-12-08
 subtext.coffee:69020804481237,subtext.coffee,15692968001749,Brioche Cinnamon Swirl (V),,,unknown,https://www.subtext.coffee/products/brioche-cinnamon-swirl-v,2026-12-08
 theangryroaster.com:39568145088671,theangryroaster.com,5763667394719,Brazil - Alta Mogiana,300g,300,coffee,https://theangryroaster.com/products/brazil-coffee,2023-11-23
@@ -71325,6 +71441,12 @@ trafficcoffee.com:45966069071938,trafficcoffee.com,8533692088386,VIVE LE VENT!,2
 trafficcoffee.com:45966069104706,trafficcoffee.com,8533692088386,VIVE LE VENT!,5lb,2268,coffee,https://www.trafficcoffee.com/products/vive-le-vent-2k26,2026-11-15
 trafficcoffee.com:46105779175490,trafficcoffee.com,7503284011074,Sublime,5lb,2268,coffee,https://www.trafficcoffee.com/products/sublime,2026-11-21
 trafficcoffee.com:46106411794498,trafficcoffee.com,8281226477634,⋆S⋆ ⋆A⋆ ⋆N⋆ ⋆G⋆ ⋆R⋆ ⋆I⋆ ⋆A⋆,5lb,2268,coffee,https://www.trafficcoffee.com/products/assemblage-sangria,2026-11-21
+trafficcoffee.com:46249257041986,trafficcoffee.com,8627344048194,BONNE ANNÉE GRAND NEZ!,300g,300,coffee,https://www.trafficcoffee.com/products/bonne-annee-grand-nez,2026-12-10
+trafficcoffee.com:46249257074754,trafficcoffee.com,8627344048194,BONNE ANNÉE GRAND NEZ!,2lb,907.2,coffee,https://www.trafficcoffee.com/products/bonne-annee-grand-nez,2026-12-10
+trafficcoffee.com:46249257107522,trafficcoffee.com,8627344048194,BONNE ANNÉE GRAND NEZ!,5lb,2268,coffee,https://www.trafficcoffee.com/products/bonne-annee-grand-nez,2026-12-10
+trafficcoffee.com:46249283452994,trafficcoffee.com,8627348373570,CÍAN ☘️,300g,300,coffee,https://www.trafficcoffee.com/products/irish-cream-☘️,2026-12-10
+trafficcoffee.com:46249283485762,trafficcoffee.com,8627348373570,CÍAN ☘️,2lb,907.2,coffee,https://www.trafficcoffee.com/products/irish-cream-☘️,2026-12-10
+trafficcoffee.com:46249283518530,trafficcoffee.com,8627348373570,CÍAN ☘️,5lb,2268,coffee,https://www.trafficcoffee.com/products/irish-cream-☘️,2026-12-10
 trafficcoffee.com:46249412067394,trafficcoffee.com,8627352535106,"""BLOWS RASPBERRY"" 💨",300g,300,coffee,https://www.trafficcoffee.com/products/blows-raspberry-💨,2026-12-05
 trafficcoffee.com:46249412100162,trafficcoffee.com,8627352535106,"""BLOWS RASPBERRY"" 💨",2lb,907.2,coffee,https://www.trafficcoffee.com/products/blows-raspberry-💨,2026-12-05
 trafficcoffee.com:46249412132930,trafficcoffee.com,8627352535106,"""BLOWS RASPBERRY"" 💨",5lb,2268,coffee,https://www.trafficcoffee.com/products/blows-raspberry-💨,2026-12-05
@@ -73440,12 +73562,16 @@ virginhillcoffee.com:68187626045713,virginhillcoffee.com,15547035386129,Virgin H
 virginhillcoffee.com:68187626078481,virginhillcoffee.com,15547035386129,Virgin Hill-Themed Christmas Ornament,3,,merch,https://virginhillcoffee.com/products/virgin-hill-themed-christmas-ornament,2026-12-08
 virginhillcoffee.com:68187626111249,virginhillcoffee.com,15547035386129,Virgin Hill-Themed Christmas Ornament,4,,merch,https://virginhillcoffee.com/products/virgin-hill-themed-christmas-ornament,2026-12-08
 virginhillcoffee.com:68187626144017,virginhillcoffee.com,15547035386129,Virgin Hill-Themed Christmas Ornament,5,,merch,https://virginhillcoffee.com/products/virgin-hill-themed-christmas-ornament,2026-12-08
+virginhillcoffee.com:68237575225617,virginhillcoffee.com,15558722191633,Neutral Stoneware Cup - Coastal Dusk,,,merch,https://virginhillcoffee.com/products/neutral-stoneware-cup-coastal-dusk,2026-12-10
+virginhillcoffee.com:68237577322769,virginhillcoffee.com,15558722453777,Brown Stoneware Cup - Copper,,,merch,https://virginhillcoffee.com/products/brown-stoneware-cup-copper,2026-12-10
 virginhillcoffee.com:68273155735825,virginhillcoffee.com,15566928183569,Mini Discovery Kits,Espressos / Beans,,coffee,https://virginhillcoffee.com/products/mini-discovery-kits,2026-12-08
 virginhillcoffee.com:68273155768593,virginhillcoffee.com,15566928183569,Mini Discovery Kits,Single Origins / Beans,,coffee,https://virginhillcoffee.com/products/mini-discovery-kits,2026-12-08
 virginhillcoffee.com:68273155801361,virginhillcoffee.com,15566928183569,Mini Discovery Kits,Blends / Beans,,coffee,https://virginhillcoffee.com/products/mini-discovery-kits,2026-12-08
+virginhillcoffee.com:68273288904977,virginhillcoffee.com,15566973337873,"Quarter Socks - First Coffee, Then Chaos",,,merch,https://virginhillcoffee.com/products/quarter-socks-first-coffee-then-chaos,2026-12-10
 virginhillcoffee.com:68273297850641,virginhillcoffee.com,15566928183569,Mini Discovery Kits,Espressos / Ground,,coffee,https://virginhillcoffee.com/products/mini-discovery-kits,2026-12-08
 virginhillcoffee.com:68273297883409,virginhillcoffee.com,15566928183569,Mini Discovery Kits,Single Origins / Ground,,coffee,https://virginhillcoffee.com/products/mini-discovery-kits,2026-12-08
 virginhillcoffee.com:68273297916177,virginhillcoffee.com,15566928183569,Mini Discovery Kits,Blends / Ground,,coffee,https://virginhillcoffee.com/products/mini-discovery-kits,2026-12-08
+virginhillcoffee.com:68273305387281,virginhillcoffee.com,15566982054161,Bonfire - 3oz candle - Mimi & August,,85,merch,https://virginhillcoffee.com/products/bonfire-3oz-bougie-reutilisable-mimi-august,2026-12-10
 virginhillcoffee.com:68273661477137,virginhillcoffee.com,9226006855953,Virgin Mady Coffee-Infused Maple Syrup,200ml,,merch,https://virginhillcoffee.com/products/virgin-mady-coffee-infused-maple-syrup,2026-12-08
 virginhillcoffee.com:68273661509905,virginhillcoffee.com,9226006855953,Virgin Mady Coffee-Infused Maple Syrup,50ml,,merch,https://virginhillcoffee.com/products/virgin-mady-coffee-infused-maple-syrup,2026-12-08
 yourstrulycoffee.myshopify.com:49922320990487,yourstrulycoffee.myshopify.com,9774678442263,The Artist Series: Semilla x SHRINE,El Sapo,250,unknown,https://yourstrulycoffee.myshopify.com/products/semilla-x-shrine-present-el-sapo,2026-11-13

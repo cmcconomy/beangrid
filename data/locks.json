@@ -124,7 +124,7 @@
   "visible_options": null
  },
  "https://bowscoffee.com/products/gift-size-coffee": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-10",
   "members_only": false,
   "visible_options": [
    "170g",
@@ -2145,12 +2145,12 @@
   ]
  },
  "https://virginhillcoffee.com/products/french-vanilla": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-10",
   "members_only": false,
   "visible_options": null
  },
  "https://virginhillcoffee.com/products/hazelnut-coffee": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-10",
   "members_only": false,
   "visible_options": null
  },
@@ -2689,7 +2689,7 @@
   ]
  },
  "https://www.nemesis.coffee/products/espresso-ethiopia-danche": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-10",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -2697,7 +2697,7 @@
   ]
  },
  "https://www.nemesis.coffee/products/ethiopia-chelchele": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-10",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -3514,6 +3514,15 @@
   "members_only": false,
   "visible_options": null
  },
+ "https://www.trafficcoffee.com/products/bonne-annee-grand-nez": {
+  "checked": "2026-12-10",
+  "members_only": false,
+  "visible_options": [
+   "2lb",
+   "300g",
+   "5lb"
+  ]
+ },
  "https://www.trafficcoffee.com/products/cafe-bravo": {
   "checked": "2026-12-09",
   "members_only": true,
@@ -3652,6 +3661,15 @@
   "checked": "2026-11-22",
   "members_only": true,
   "visible_options": null
+ },
+ "https://www.trafficcoffee.com/products/irish-cream-\u2618\ufe0f": {
+  "checked": "2026-12-10",
+  "members_only": false,
+  "visible_options": [
+   "2lb",
+   "300g",
+   "5lb"
+  ]
  },
  "https://www.trafficcoffee.com/products/jb9": {
   "checked": "2026-11-22",
