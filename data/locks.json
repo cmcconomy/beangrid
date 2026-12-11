@@ -119,7 +119,7 @@
   ]
  },
  "https://birdycoffeeco.ca/products/carpet-one-homes-for-heroes": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-11",
   "members_only": false,
   "visible_options": null
  },
@@ -1056,7 +1056,7 @@
   ]
  },
  "https://ethicalbean.com/products/classic-medium-whole-bean-coffee": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-11",
   "members_only": false,
   "visible_options": [
    "whole bean bag (12oz)"
@@ -1166,6 +1166,15 @@
    "Espresso",
    "Filter",
    "Whole Beans"
+  ]
+ },
+ "https://fernwoodcoffee.com/products/1976-espresso-wholesale": {
+  "checked": "2026-12-11",
+  "members_only": false,
+  "visible_options": [
+   "5 lb bulk bag",
+   "Case (12 x 454g)",
+   "Half case (6 x 454g)"
   ]
  },
  "https://firebeancoffee.ca/products/1-x-4-pound-pouch": {
@@ -2705,7 +2714,7 @@
   ]
  },
  "https://www.nemesis.coffee/products/feature-espresso-ethiopia-uraga-suke": {
-  "checked": "2026-11-25",
+  "checked": "2026-12-11",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -3635,7 +3644,7 @@
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/good-vibes": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-11",
   "members_only": false,
   "visible_options": [
    "2lb",
