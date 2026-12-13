@@ -45,7 +45,7 @@
   ]
  },
  "https://balzacs.com/products/a-dark-affair": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "10 oz can",
@@ -86,7 +86,7 @@
   ]
  },
  "https://balzacs.com/products/swiss-water-decaf": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "10 oz can",
@@ -1048,7 +1048,7 @@
   ]
  },
  "https://ethicalbean.com/products/bold-dark-whole-bean-coffee": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "whole bean bag (12oz)",
@@ -1155,7 +1155,7 @@
   ]
  },
  "https://farocoffee.com/products/liscio-blend-chefs-discoveries": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2 LB",
@@ -1179,6 +1179,21 @@
  },
  "https://fernwoodcoffee.com/products/fernwood-blend-wholesale": {
   "checked": "2026-12-12",
+  "members_only": true,
+  "visible_options": null
+ },
+ "https://fernwoodcoffee.com/products/mile-zero-decaf-wholesale": {
+  "checked": "2026-12-13",
+  "members_only": true,
+  "visible_options": null
+ },
+ "https://fernwoodcoffee.com/products/strongback-blend-wholesale": {
+  "checked": "2026-12-13",
+  "members_only": true,
+  "visible_options": null
+ },
+ "https://fernwoodcoffee.com/products/west-coast-trail-blend-wholesale": {
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
@@ -2546,7 +2561,7 @@
   ]
  },
  "https://www.downeastcoffee.ca/products/caf-du-gaboteur": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "1 lb",
@@ -2563,7 +2578,7 @@
   ]
  },
  "https://www.downeastcoffee.ca/products/cafe-beausoleil": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "1 lb",
@@ -3582,12 +3597,12 @@
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/crew-collective-renaissance": {
-  "checked": "2026-11-24",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/crew-filter": {
-  "checked": "2026-11-24",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
@@ -3667,12 +3682,12 @@
   ]
  },
  "https://www.trafficcoffee.com/products/humble-filter": {
-  "checked": "2026-11-21",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/humble-resilience": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
@@ -3686,7 +3701,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/jb9": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3704,7 +3719,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/juice-bomb-9-pb": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "200g",
@@ -3713,17 +3728,17 @@
   ]
  },
  "https://www.trafficcoffee.com/products/le-kahera": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/le-petit-dep-lpd": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/loc-rung-lychee": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3732,17 +3747,17 @@
   ]
  },
  "https://www.trafficcoffee.com/products/louisa-1": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/louisa-dark-decaf": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/lovebuzzz": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3751,7 +3766,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/mano-vince-la-sete": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
@@ -3765,7 +3780,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/milkshakeespresso": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3783,7 +3798,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/mustefa-abakeno": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3792,12 +3807,12 @@
   ]
  },
  "https://www.trafficcoffee.com/products/mystery-bag": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/nguisse-keyamo": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3806,7 +3821,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/nguisse-nare": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3815,7 +3830,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/odd-coffee-collaboration-avec-messorem": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": null
  },
@@ -3829,7 +3844,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/oma-fontule": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3838,12 +3853,12 @@
   ]
  },
  "https://www.trafficcoffee.com/products/phin-blend": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/pie-face": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "300g"
@@ -3859,7 +3874,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/reshad": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3868,7 +3883,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/roberta-eduardo-pereira": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3886,12 +3901,12 @@
   ]
  },
  "https://www.trafficcoffee.com/products/savsav-brewster": {
-  "checked": "2026-11-22",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/sofia-cafe": {
-  "checked": "2026-11-24",
+  "checked": "2026-12-13",
   "members_only": true,
   "visible_options": null
  },
