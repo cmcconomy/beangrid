@@ -299,11 +299,11 @@
  "equatorcoffeeroasters.com": {
   "url": "https://equatorcoffeeroasters.com",
   "roaster": "Equator Coffee Roasters",
-  "status": "failed",
-  "error": "non-JSON response from https://equator.ca/?shpxid=8f2d8a41-040d-4ecd-ad2e-ac6c5dd4d847 (not a Shopify store?)",
-  "last_ok": "2026-12-03",
-  "coffee_variants": 0,
-  "last_count": 272,
+  "status": "ok",
+  "error": null,
+  "last_ok": "2026-12-14",
+  "coffee_variants": 217,
+  "last_count": 271,
   "pending_count": null,
   "pending_runs": 0
  },
@@ -486,11 +486,11 @@
  "lheureuxinc.com": {
   "url": "https://lheureuxinc.com",
   "roaster": "Brossard",
-  "status": "stale",
-  "error": "gave up after 7 attempts: HTTP 429",
-  "last_ok": "2026-12-13",
+  "status": "ok",
+  "error": null,
+  "last_ok": "2026-12-14",
   "coffee_variants": 112,
-  "last_count": 2262,
+  "last_count": 2261,
   "pending_count": null,
   "pending_runs": 0
  },
