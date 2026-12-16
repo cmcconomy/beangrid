@@ -299,13 +299,13 @@
  "equatorcoffeeroasters.com": {
   "url": "https://equatorcoffeeroasters.com",
   "roaster": "Equator Coffee Roasters",
-  "status": "stale",
-  "error": "only 9 products vs 271 last time (truncated?)",
-  "last_ok": "2026-12-14",
-  "coffee_variants": 217,
-  "last_count": 271,
-  "pending_count": 9,
-  "pending_runs": 1
+  "status": "ok",
+  "error": null,
+  "last_ok": "2026-12-16",
+  "coffee_variants": 6,
+  "last_count": 10,
+  "pending_count": null,
+  "pending_runs": 0
  },
  "ethicalbean.com": {
   "url": "https://ethicalbean.com",
