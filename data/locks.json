@@ -85,6 +85,22 @@
    "Whole bean"
   ]
  },
+ "https://balzacs.com/products/espresso-blend": {
+  "checked": "2026-12-21",
+  "members_only": false,
+  "visible_options": [
+   "10 oz can",
+   "12 oz",
+   "2.27 kg",
+   "2lb",
+   "300 g",
+   "340 g",
+   "5 lb",
+   "907g",
+   "Ground coffee",
+   "Whole bean"
+  ]
+ },
  "https://balzacs.com/products/swiss-water-decaf": {
   "checked": "2026-12-13",
   "members_only": false,
@@ -120,6 +136,11 @@
  },
  "https://birdycoffeeco.ca/products/carpet-one-homes-for-heroes": {
   "checked": "2026-12-11",
+  "members_only": false,
+  "visible_options": null
+ },
+ "https://bowscoffee.com/products/fernandez-family": {
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
@@ -422,6 +443,16 @@
  },
  "https://cafepista.com/products/decaf-colectivo-colombie": {
   "checked": "2026-11-19",
+  "members_only": false,
+  "visible_options": [
+   "300G",
+   "3KG",
+   "908G",
+   "En grain"
+  ]
+ },
+ "https://cafepista.com/products/decaf-huila-fortune-gesha-colombie": {
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": [
    "300G",
@@ -1387,7 +1418,7 @@
   ]
  },
  "https://justuscoffee.com/products/founders-roast-display-shipper": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-21",
   "members_only": true,
   "visible_options": null
  },
@@ -1412,7 +1443,7 @@
   ]
  },
  "https://justuscoffee.com/products/french-italian-half-pallet": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-21",
   "members_only": true,
   "visible_options": null
  },
@@ -1648,7 +1679,7 @@
   ]
  },
  "https://kickinghorsecoffee.ca/products/cliff-hanger-espresso-coffee": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": [
    "454g",
@@ -2122,7 +2153,7 @@
   ]
  },
  "https://structurecoffeeroasters.com/products/winter-pack": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": [
    "Espresso grind",
@@ -2634,6 +2665,14 @@
    "5lb"
   ]
  },
+ "https://www.elevenspeedcoffee.ca/products/papua-new-guinea-chimbu-copy": {
+  "checked": "2026-12-21",
+  "members_only": false,
+  "visible_options": [
+   "1kg",
+   "2.3kg"
+  ]
+ },
  "https://www.movingcoffee.com/products/phantom": {
   "checked": "2026-12-08",
   "members_only": false,
@@ -2746,6 +2785,14 @@
  },
  "https://www.nemesis.coffee/products/feature-espresso-ethiopia-uraga-suke": {
   "checked": "2026-12-11",
+  "members_only": false,
+  "visible_options": [
+   "1kg",
+   "250g"
+  ]
+ },
+ "https://www.nemesis.coffee/products/guatemala-familia-zelaya-tekisic": {
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": [
    "1kg",
@@ -3082,17 +3129,17 @@
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-dinkalem-ademe-zema-natural": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-gutiti-natural": {
-  "checked": "2026-11-28",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-gutiti-yirgacheffe-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
@@ -3107,32 +3154,32 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-halo-beriti-special-prep-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-kayon-mountain-shakiso-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-layo-teraga-guji-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-mate-matiwos-lot-1-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-mate-matiwos-lot-2-keramo-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-metu-illubabor-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
@@ -3147,7 +3194,7 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-musa-abalulesa-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
@@ -3162,7 +3209,7 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-nguisse-nare-bombe-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
@@ -3177,57 +3224,57 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-qabballe-raro-nensebo-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-shantawene-natural-lot-447": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-tagel-alemayehu-hambela-site-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-tagel-alemayehu-hambela-site-washe": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-tariku-kare-bombe-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-tariku-kare-bombe-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-tebe-melge-natural": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-udesa-fora-station-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/guatemala-ana-nolasco-pascual-washed-copy": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/guatemala-axola-cooperative-manos-de-mujer-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/guatemala-ella-todos-santos-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
@@ -3242,22 +3289,22 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/guatemala-farms-of-sierra-de-las-minas-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/guatemala-huehuetenango-primavera-family-lot-2025-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/guatemala-huehuetenango-primavera-family-lot-2026-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/guatemala-huixoc-huehuetenango-washed": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
  },
@@ -3598,6 +3645,11 @@
   "members_only": true,
   "visible_options": null
  },
+ "https://www.trafficcoffee.com/products/caramello-brazil-5lb": {
+  "checked": "2026-12-21",
+  "members_only": true,
+  "visible_options": null
+ },
  "https://www.trafficcoffee.com/products/chez-popo": {
   "checked": "2026-12-09",
   "members_only": true,
@@ -3633,7 +3685,7 @@
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/dante-street": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3983,7 +4035,7 @@
   ]
  },
  "https://zabcafe.com/products/bon-matin": {
-  "checked": "2026-12-01",
+  "checked": "2026-12-21",
   "members_only": false,
   "visible_options": [
    "100g",
