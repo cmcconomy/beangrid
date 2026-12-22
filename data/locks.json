@@ -2162,7 +2162,7 @@
   ]
  },
  "https://ursaecafe.com/products/7-cielo": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "2 lbs",
@@ -2171,7 +2171,7 @@
   ]
  },
  "https://ursaecafe.com/products/borealis": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "2 lbs",
@@ -2266,7 +2266,7 @@
   ]
  },
  "https://www.brulerieduquai.com/products/bad-girl-espresso": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -2280,7 +2280,7 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/bosco": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -2353,7 +2353,7 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/crema-special": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -2362,7 +2362,7 @@
   ]
  },
  "https://www.brulerieduquai.com/products/decaf-bio": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -2894,6 +2894,16 @@
   "members_only": false,
   "visible_options": null
  },
+ "https://www.roguewavecoffee.ca/products/china-yunlan-estate-gelong-river-natural": {
+  "checked": "2026-12-22",
+  "members_only": false,
+  "visible_options": [
+   "1 kg",
+   "2.5 kg",
+   "340 g",
+   "40 g"
+  ]
+ },
  "https://www.roguewavecoffee.ca/products/colombia-buesaco-regional-lot-washed": {
   "checked": "2026-12-14",
   "members_only": false,
@@ -3028,6 +3038,16 @@
   "checked": "2026-12-16",
   "members_only": false,
   "visible_options": null
+ },
+ "https://www.roguewavecoffee.ca/products/costa-rica-ivan-solis-cuatro-vientos-catuai-candy-natural": {
+  "checked": "2026-12-22",
+  "members_only": false,
+  "visible_options": [
+   "1 KG",
+   "2.5 KG",
+   "340g",
+   "40g"
+  ]
  },
  "https://www.roguewavecoffee.ca/products/costa-rica-ivan-solis-cuatro-vientos-modulacion-aromatica-natural": {
   "checked": "2026-12-16",
@@ -3167,6 +3187,16 @@
   "checked": "2026-12-21",
   "members_only": false,
   "visible_options": null
+ },
+ "https://www.roguewavecoffee.ca/products/ethiopia-layo-teraga-guji-washed-1": {
+  "checked": "2026-12-22",
+  "members_only": false,
+  "visible_options": [
+   "1 kg",
+   "2.5 kg",
+   "340 g",
+   "40g"
+  ]
  },
  "https://www.roguewavecoffee.ca/products/ethiopia-mate-matiwos-lot-1-natural": {
   "checked": "2026-12-21",
@@ -3348,7 +3378,7 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/honduras-gerardo-moreno-parainema-natural": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
@@ -3368,7 +3398,7 @@
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/kenya-maganjo-washed": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
@@ -3388,12 +3418,12 @@
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/myanmar-myay-ni-kone-natural-2026": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/myanmar-ta-ngo-village-lot-84-catuai-washed": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
@@ -3412,7 +3442,7 @@
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/nicaragua-el-limoncillo-javanica-washed": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
@@ -3422,12 +3452,12 @@
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/nicaragua-nueva-segovia-washed": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/panama-boquete-washed": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
@@ -3447,7 +3477,7 @@
   ]
  },
  "https://www.roguewavecoffee.ca/products/panama-carmen-estate-caturra-lot-6-washed": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
@@ -3457,17 +3487,17 @@
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/peru-maria-estela-la-perla-yellow-caturra-washed": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/rwanda-dukorere-duterimbere-lot-33-natural": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
  "https://www.roguewavecoffee.ca/products/rwanda-dukorere-kawa-bukure-lot-5-washed": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": null
  },
@@ -3792,7 +3822,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/jean-guy": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3853,7 +3883,7 @@
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/marcelo-assis": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -4065,7 +4095,7 @@
   ]
  },
  "https://zabcafe.com/products/brewmance-1": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "100g",
@@ -4095,7 +4125,7 @@
   ]
  },
  "https://zabcafe.com/products/colombie-huila-decafeine": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "100g",
@@ -4105,7 +4135,7 @@
   ]
  },
  "https://zabcafe.com/products/demi-caf-espresso": {
-  "checked": "2026-12-02",
+  "checked": "2026-12-22",
   "members_only": false,
   "visible_options": [
    "100g",

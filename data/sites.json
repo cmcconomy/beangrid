@@ -497,11 +497,11 @@
  "lheureuxinc.com": {
   "url": "https://lheureuxinc.com",
   "roaster": "Brossard",
-  "status": "stale",
-  "error": "gave up after 7 attempts: HTTP 429",
-  "last_ok": "2026-12-16",
+  "status": "ok",
+  "error": null,
+  "last_ok": "2026-12-22",
   "coffee_variants": 112,
-  "last_count": 2260,
+  "last_count": 2257,
   "pending_count": null,
   "pending_runs": 0
  },
