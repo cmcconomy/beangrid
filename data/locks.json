@@ -1089,6 +1089,17 @@
    "Whole Bean"
   ]
  },
+ "https://equatorcoffeeroasters.com/products/single-origin-of-the-month": {
+  "checked": "2026-12-23",
+  "members_only": false,
+  "visible_options": [
+   "2.27kg/5lb",
+   "340g/12oz",
+   "908g/2lb",
+   "Ground - Medium",
+   "Whole Bean"
+  ]
+ },
  "https://ethicalbean.com/products/bold-dark-whole-bean-coffee": {
   "checked": "2026-12-13",
   "members_only": false,
@@ -2371,7 +2382,7 @@
   ]
  },
  "https://www.brulerieduquai.com/products/decaf-espresso": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -2387,7 +2398,7 @@
   ]
  },
  "https://www.brulerieduquai.com/products/edition-mousson": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -2396,7 +2407,7 @@
   ]
  },
  "https://www.brulerieduquai.com/products/espresso-italiano-bio": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -2405,7 +2416,7 @@
   ]
  },
  "https://www.brulerieduquai.com/products/espresso-milano": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -2433,7 +2444,7 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/eveil-du-boulanger": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -2460,7 +2471,7 @@
   "visible_options": null
  },
  "https://www.brulerieduquai.com/products/inspiri-bio": {
-  "checked": "2026-12-03",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "10kg - en grains",
@@ -3901,7 +3912,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/minutepapillon": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -3947,7 +3958,7 @@
   "visible_options": null
  },
  "https://www.trafficcoffee.com/products/olympus": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -4004,7 +4015,7 @@
   ]
  },
  "https://www.trafficcoffee.com/products/santa-margarita": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "2lb",
@@ -4145,7 +4156,7 @@
   ]
  },
  "https://zabcafe.com/products/ethiopie-kossa-geshe": {
-  "checked": "2026-12-04",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "100g",
@@ -4155,7 +4166,7 @@
   ]
  },
  "https://zabcafe.com/products/ethiopie-tero": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "100g",
@@ -4165,7 +4176,7 @@
   ]
  },
  "https://zabcafe.com/products/froste-melange-des-fetes": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "100g",
@@ -4185,7 +4196,7 @@
   ]
  },
  "https://zabcafe.com/products/guatemala-raul-perez": {
-  "checked": "2026-12-05",
+  "checked": "2026-12-23",
   "members_only": false,
   "visible_options": [
    "100g",
